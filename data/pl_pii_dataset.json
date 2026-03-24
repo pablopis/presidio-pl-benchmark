@@ -1,0 +1,4936 @@
+[
+  {
+    "id": 0,
+    "text": "Stopa procentowa kredytu wynosi 7.5% w skali roku, a prowizja 2% od kwoty kredytu.",
+    "entities": []
+  },
+  {
+    "id": 1,
+    "text": "Numer NIP firmy klienta: 338-908-38-62. Kontakt telefoniczny: +48 702 654 235.",
+    "entities": [
+      {
+        "type": "PL_NIP",
+        "start": 25,
+        "end": 38,
+        "value": "338-908-38-62"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 62,
+        "end": 77,
+        "value": "+48 702 654 235"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "text": "Wniosek o kartę kredytową: Maria Kwiatkowski, ul. Słowackiego 143, Częstochowa, NIP 0341316477, tel. 725-534-192.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 27,
+        "end": 44,
+        "value": "Maria Kwiatkowski"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 84,
+        "end": 94,
+        "value": "0341316477"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 101,
+        "end": 112,
+        "value": "725-534-192"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "text": "Faktura VAT wystawiona na NIP 6724238847 dla Andrzej Zieliński, adres email: andrzej20@wp.pl.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 45,
+        "end": 62,
+        "value": "Andrzej Zieliński"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 30,
+        "end": 40,
+        "value": "6724238847"
+      },
+      {
+        "type": "EMAIL_ADDRESS",
+        "start": 77,
+        "end": 92,
+        "value": "andrzej20@wp.pl"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "text": "Wniosek o kartę kredytową: Dorota Pawłowski, ul. Parkowa 93, Wrocław, NIP 6270482816, tel. +48 789 325 288.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 27,
+        "end": 43,
+        "value": "Dorota Pawłowski"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 74,
+        "end": 84,
+        "value": "6270482816"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 91,
+        "end": 106,
+        "value": "+48 789 325 288"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "text": "Nowa polityka zarządzania ryzykiem operacyjnym wchodzi w życie z dniem 1 kwietnia 2026.",
+    "entities": []
+  },
+  {
+    "id": 6,
+    "text": "Kurs EUR/PLN na dzień 20.03.2026 wynosi 4.2850, a USD/PLN 3.9120.",
+    "entities": []
+  },
+  {
+    "id": 7,
+    "text": "Proszę o kontakt z Krystyna Nowakowski pod numerem +48 813 315 098 w sprawie wniosku kredytowego nr 2026/03/1847.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 19,
+        "end": 38,
+        "value": "Krystyna Nowakowski"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 51,
+        "end": 66,
+        "value": "+48 813 315 098"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "text": "Proszę o przelew na konto PL 41 1540 2167 8514 8825 1331 2579 dla klienta Piotr Piotrowski.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 74,
+        "end": 90,
+        "value": "Piotr Piotrowski"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 26,
+        "end": 61,
+        "value": "PL 41 1540 2167 8514 8825 1331 2579"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "text": "Faktura VAT wystawiona na NIP 773-602-60-63 dla Piotr Kwiatkowski, adres email: pkwiatkowski@gmail.com.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 48,
+        "end": 65,
+        "value": "Piotr Kwiatkowski"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 30,
+        "end": 43,
+        "value": "773-602-60-63"
+      },
+      {
+        "type": "EMAIL_ADDRESS",
+        "start": 80,
+        "end": 102,
+        "value": "pkwiatkowski@gmail.com"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "text": "Dzień dobry, jestem Dariusz Kamiński i chciałbym otworzyć rachunek bieżący. Mój PESEL to 53090387137.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 20,
+        "end": 36,
+        "value": "Dariusz Kamiński"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 89,
+        "end": 100,
+        "value": "53090387137"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "text": "Numer NIP firmy klienta: 4118244934. Kontakt telefoniczny: +48 648 740 164.",
+    "entities": [
+      {
+        "type": "PL_NIP",
+        "start": 25,
+        "end": 35,
+        "value": "4118244934"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 59,
+        "end": 74,
+        "value": "+48 648 740 164"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "text": "Notatka: klient Wojciech Nowak z Katowice potrzebuje nowego tokenu do bankowości elektronicznej.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 16,
+        "end": 30,
+        "value": "Wojciech Nowak"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "text": "Kurs EUR/PLN na dzień 20.03.2026 wynosi 4.2850, a USD/PLN 3.9120.",
+    "entities": []
+  },
+  {
+    "id": 14,
+    "text": "Regulamin promocji obowiązuje od 1 stycznia 2026 do 31 marca 2026 roku.",
+    "entities": []
+  },
+  {
+    "id": 15,
+    "text": "Raport kwartalny wskazuje na wzrost aktywów o 12% rok do roku.",
+    "entities": []
+  },
+  {
+    "id": 16,
+    "text": "Godziny otwarcia oddziału: poniedziałek-piątek 9:00-17:00, sobota 9:00-13:00.",
+    "entities": []
+  },
+  {
+    "id": 17,
+    "text": "Kurs EUR/PLN na dzień 20.03.2026 wynosi 4.2850, a USD/PLN 3.9120.",
+    "entities": []
+  },
+  {
+    "id": 18,
+    "text": "Faktura VAT wystawiona na NIP 9401965564 dla Małgorzata Jankowski, adres email: mjankowski@interia.pl.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 45,
+        "end": 65,
+        "value": "Małgorzata Jankowski"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 30,
+        "end": 40,
+        "value": "9401965564"
+      },
+      {
+        "type": "EMAIL_ADDRESS",
+        "start": 80,
+        "end": 101,
+        "value": "mjankowski@interia.pl"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "text": "Wniosek o kartę kredytową: Małgorzata Woźniak, ul. Ogrodowa 86, Białystok, NIP 629-946-80-40, tel. 899 577 738.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 27,
+        "end": 45,
+        "value": "Małgorzata Woźniak"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 79,
+        "end": 92,
+        "value": "629-946-80-40"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 99,
+        "end": 110,
+        "value": "899 577 738"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "text": "Weryfikacja tożsamości klienta Marek Woźniak, numer PESEL 64040502515, zakończona pozytywnie.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 31,
+        "end": 44,
+        "value": "Marek Woźniak"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 58,
+        "end": 69,
+        "value": "64040502515"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "text": "Wniosek o kartę kredytową: Dariusz Mazur, ul. Marszałkowska 53, Radom, NIP 873-471-43-45, tel. 522 362 316.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 27,
+        "end": 40,
+        "value": "Dariusz Mazur"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 75,
+        "end": 88,
+        "value": "873-471-43-45"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 95,
+        "end": 106,
+        "value": "522 362 316"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "text": "Nowa polityka zarządzania ryzykiem operacyjnym wchodzi w życie z dniem 1 kwietnia 2026.",
+    "entities": []
+  },
+  {
+    "id": 23,
+    "text": "Audytor prosi o udostępnienie danych klienta Zofia Nowak: PESEL 04301348809, nr konta PL98249048927025375731498749.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 45,
+        "end": 56,
+        "value": "Zofia Nowak"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 64,
+        "end": 75,
+        "value": "04301348809"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 86,
+        "end": 114,
+        "value": "PL98249048927025375731498749"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "text": "Klient Dorota Dąbrowski zamieszkały przy ul. Polna 51, Częstochowa, prosi o zmianę limitu karty.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 7,
+        "end": 23,
+        "value": "Dorota Dąbrowski"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "text": "Weryfikacja tożsamości klienta Marek Wójcik, numer PESEL 94052870092, zakończona pozytywnie.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 31,
+        "end": 43,
+        "value": "Marek Wójcik"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 57,
+        "end": 68,
+        "value": "94052870092"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "text": "Nowa polityka zarządzania ryzykiem operacyjnym wchodzi w życie z dniem 1 kwietnia 2026.",
+    "entities": []
+  },
+  {
+    "id": 27,
+    "text": "Weryfikacja tożsamości klienta Natalia Zieliński, numer PESEL 98081962465, zakończona pozytywnie.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 31,
+        "end": 48,
+        "value": "Natalia Zieliński"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 62,
+        "end": 73,
+        "value": "98081962465"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "text": "Proszę o kontakt z Łukasz Krawczyk pod numerem +48 849 894 134 w sprawie wniosku kredytowego nr 2026/03/1847.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 19,
+        "end": 34,
+        "value": "Łukasz Krawczyk"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 47,
+        "end": 62,
+        "value": "+48 849 894 134"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "text": "Dane do przelewu: Maria Grabowski, IBAN: PL 89 1020 0200 5122 2019 3763 3147, tytuł: opłata za usługę doradztwa.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 18,
+        "end": 33,
+        "value": "Maria Grabowski"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 41,
+        "end": 76,
+        "value": "PL 89 1020 0200 5122 2019 3763 3147"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "text": "Proszę o kontakt z Rafał Woźniak pod numerem +48 747 134 936 w sprawie wniosku kredytowego nr 2026/03/1847.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 19,
+        "end": 32,
+        "value": "Rafał Woźniak"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 45,
+        "end": 60,
+        "value": "+48 747 134 936"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "text": "Weryfikacja tożsamości klienta Magdalena Pawłowski, numer PESEL 97101044909, zakończona pozytywnie.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 31,
+        "end": 50,
+        "value": "Magdalena Pawłowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 64,
+        "end": 75,
+        "value": "97101044909"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "text": "Klient Rafał Krawczyk zamieszkały przy ul. Mickiewicza 69, Kraków, prosi o zmianę limitu karty.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 7,
+        "end": 21,
+        "value": "Rafał Krawczyk"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "text": "Notatka: klient Magdalena Kwiatkowski z Radom potrzebuje nowego tokenu do bankowości elektronicznej.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 16,
+        "end": 37,
+        "value": "Magdalena Kwiatkowski"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "text": "Zgłoszenie reklamacji od klienta Grzegorz Woźniak, tel. +48 805 766 270, dotyczące transakcji z dnia 15.03.2026.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 33,
+        "end": 49,
+        "value": "Grzegorz Woźniak"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 56,
+        "end": 71,
+        "value": "+48 805 766 270"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "text": "Klient Rafał Kowalczyk (PESEL: 54082699250) złożył wniosek o kredyt hipoteczny na kwotę 450 000 PLN.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 7,
+        "end": 22,
+        "value": "Rafał Kowalczyk"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 31,
+        "end": 42,
+        "value": "54082699250"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "text": "Audytor prosi o udostępnienie danych klienta Justyna Mazur: PESEL 86112618429, nr konta PL 12 1050 1293 4338 4052 3430 5131.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 45,
+        "end": 58,
+        "value": "Justyna Mazur"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 66,
+        "end": 77,
+        "value": "86112618429"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 88,
+        "end": 123,
+        "value": "PL 12 1050 1293 4338 4052 3430 5131"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "text": "Zgłoszenie reklamacji od klienta Maria Pawłowski, tel. 614 562 328, dotyczące transakcji z dnia 15.03.2026.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 33,
+        "end": 48,
+        "value": "Maria Pawłowski"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 55,
+        "end": 66,
+        "value": "614 562 328"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "text": "Godziny otwarcia oddziału: poniedziałek-piątek 9:00-17:00, sobota 9:00-13:00.",
+    "entities": []
+  },
+  {
+    "id": 39,
+    "text": "Raport kwartalny wskazuje na wzrost aktywów o 12% rok do roku.",
+    "entities": []
+  },
+  {
+    "id": 40,
+    "text": "W ramach procesu KYC zweryfikowano dane klienta Kamil Wiśniewski, PESEL 59042869270, adres: ul. Piłsudskiego 61, Wrocław.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 48,
+        "end": 64,
+        "value": "Kamil Wiśniewski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 72,
+        "end": 83,
+        "value": "59042869270"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "text": "Notatka: klient Natalia Kozłowski z Bydgoszcz potrzebuje nowego tokenu do bankowości elektronicznej.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 16,
+        "end": 33,
+        "value": "Natalia Kozłowski"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "text": "Rachunek bankowy PL 47 2490 2417 0051 0826 0577 2972 należy do Beata Lewandowski (PESEL 87042789029).",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 63,
+        "end": 80,
+        "value": "Beata Lewandowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 88,
+        "end": 99,
+        "value": "87042789029"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 17,
+        "end": 52,
+        "value": "PL 47 2490 2417 0051 0826 0577 2972"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "text": "Proszę wysłać potwierdzenie na adres kamil65@yahoo.com lub zadzwonić pod numer 649 985 698.",
+    "entities": [
+      {
+        "type": "PL_PHONE",
+        "start": 79,
+        "end": 90,
+        "value": "649 985 698"
+      },
+      {
+        "type": "EMAIL_ADDRESS",
+        "start": 37,
+        "end": 54,
+        "value": "kamil65@yahoo.com"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "text": "Raport kwartalny wskazuje na wzrost aktywów o 12% rok do roku.",
+    "entities": []
+  },
+  {
+    "id": 45,
+    "text": "Stopa procentowa kredytu wynosi 7.5% w skali roku, a prowizja 2% od kwoty kredytu.",
+    "entities": []
+  },
+  {
+    "id": 46,
+    "text": "Stopa procentowa kredytu wynosi 7.5% w skali roku, a prowizja 2% od kwoty kredytu.",
+    "entities": []
+  },
+  {
+    "id": 47,
+    "text": "System bankowości elektronicznej będzie niedostępny w dniach 25-26 marca z powodu prac serwisowych.",
+    "entities": []
+  },
+  {
+    "id": 48,
+    "text": "Notatka: klient Marcin Mazur z Kraków potrzebuje nowego tokenu do bankowości elektronicznej.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 16,
+        "end": 28,
+        "value": "Marcin Mazur"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "text": "Alert AML: transakcja na konto PL96249091132069587404815140 od klienta Justyna Lewandowski przekracza próg raportowania.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 71,
+        "end": 90,
+        "value": "Justyna Lewandowski"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 31,
+        "end": 59,
+        "value": "PL96249091132069587404815140"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "text": "Rachunek bankowy PL 37 1870 9768 2802 6768 3999 0688 należy do Natalia Dąbrowski (PESEL 60061073843).",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 63,
+        "end": 80,
+        "value": "Natalia Dąbrowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 88,
+        "end": 99,
+        "value": "60061073843"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 17,
+        "end": 52,
+        "value": "PL 37 1870 9768 2802 6768 3999 0688"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "text": "Numer NIP firmy klienta: 060-715-96-92. Kontakt telefoniczny: 841-605-297.",
+    "entities": [
+      {
+        "type": "PL_NIP",
+        "start": 25,
+        "end": 38,
+        "value": "060-715-96-92"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 62,
+        "end": 73,
+        "value": "841-605-297"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "text": "Wpłata gotówkowa 15 000 PLN od klienta Katarzyna Jankowski (PESEL 05252434722) na rachunek PL63249027549196049294793036.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 39,
+        "end": 58,
+        "value": "Katarzyna Jankowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 66,
+        "end": 77,
+        "value": "05252434722"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 91,
+        "end": 119,
+        "value": "PL63249027549196049294793036"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "text": "Dzień dobry, jestem Magdalena Szymański i chciałbym otworzyć rachunek bieżący. Mój PESEL to 87011251902.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 20,
+        "end": 39,
+        "value": "Magdalena Szymański"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 92,
+        "end": 103,
+        "value": "87011251902"
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "text": "Proszę o przelew na konto PL27249046347363735977835358 dla klienta Natalia Kwiatkowski.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 67,
+        "end": 86,
+        "value": "Natalia Kwiatkowski"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 26,
+        "end": 54,
+        "value": "PL27249046347363735977835358"
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "text": "Nowa polityka zarządzania ryzykiem operacyjnym wchodzi w życie z dniem 1 kwietnia 2026.",
+    "entities": []
+  },
+  {
+    "id": 56,
+    "text": "Dane do przelewu: Dariusz Wiśniewski, IBAN: PL39109059403247327314827484, tytuł: opłata za usługę doradztwa.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 18,
+        "end": 36,
+        "value": "Dariusz Wiśniewski"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 44,
+        "end": 72,
+        "value": "PL39109059403247327314827484"
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "text": "Faktura VAT wystawiona na NIP 2392407587 dla Karolina Lewandowski, adres email: klewandowski@interia.pl.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 45,
+        "end": 65,
+        "value": "Karolina Lewandowski"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 30,
+        "end": 40,
+        "value": "2392407587"
+      },
+      {
+        "type": "EMAIL_ADDRESS",
+        "start": 80,
+        "end": 103,
+        "value": "klewandowski@interia.pl"
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "text": "Raport do GIIF: klient Marek Jankowski (NIP: 472-779-01-07) wykonał serię transakcji gotówkowych.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 23,
+        "end": 38,
+        "value": "Marek Jankowski"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 45,
+        "end": 58,
+        "value": "472-779-01-07"
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "text": "Nowa polityka zarządzania ryzykiem operacyjnym wchodzi w życie z dniem 1 kwietnia 2026.",
+    "entities": []
+  },
+  {
+    "id": 60,
+    "text": "Dzień dobry, jestem Jan Piotrowski i chciałbym otworzyć rachunek bieżący. Mój PESEL to 86042314752.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 20,
+        "end": 34,
+        "value": "Jan Piotrowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 87,
+        "end": 98,
+        "value": "86042314752"
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "text": "Godziny otwarcia oddziału: poniedziałek-piątek 9:00-17:00, sobota 9:00-13:00.",
+    "entities": []
+  },
+  {
+    "id": 62,
+    "text": "System bankowości elektronicznej będzie niedostępny w dniach 25-26 marca z powodu prac serwisowych.",
+    "entities": []
+  },
+  {
+    "id": 63,
+    "text": "W ramach procesu KYC zweryfikowano dane klienta Monika Grabowski, PESEL 71110685067, adres: ul. Parkowa 99, Sosnowiec.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 48,
+        "end": 64,
+        "value": "Monika Grabowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 72,
+        "end": 83,
+        "value": "71110685067"
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "text": "W ramach procesu KYC zweryfikowano dane klienta Robert Krawczyk, PESEL 73090982019, adres: ul. Marszałkowska 37, Gdańsk.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 48,
+        "end": 63,
+        "value": "Robert Krawczyk"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 71,
+        "end": 82,
+        "value": "73090982019"
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "text": "Raport kwartalny wskazuje na wzrost aktywów o 12% rok do roku.",
+    "entities": []
+  },
+  {
+    "id": 66,
+    "text": "Wniosek o kartę kredytową: Kamil Kowalski, ul. Długa 126, Białystok, NIP 1928565433, tel. 527-868-144.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 27,
+        "end": 41,
+        "value": "Kamil Kowalski"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 73,
+        "end": 83,
+        "value": "1928565433"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 90,
+        "end": 101,
+        "value": "527-868-144"
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "text": "Rachunek bankowy PL 58 2490 1063 9766 8911 3730 9930 należy do Katarzyna Kwiatkowski (PESEL 61121508947).",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 63,
+        "end": 84,
+        "value": "Katarzyna Kwiatkowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 92,
+        "end": 103,
+        "value": "61121508947"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 17,
+        "end": 52,
+        "value": "PL 58 2490 1063 9766 8911 3730 9930"
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "text": "Regulamin promocji obowiązuje od 1 stycznia 2026 do 31 marca 2026 roku.",
+    "entities": []
+  },
+  {
+    "id": 69,
+    "text": "Proszę wysłać potwierdzenie na adres beata.nowakowski@outlook.com lub zadzwonić pod numer +48 798 182 992.",
+    "entities": [
+      {
+        "type": "PL_PHONE",
+        "start": 90,
+        "end": 105,
+        "value": "+48 798 182 992"
+      },
+      {
+        "type": "EMAIL_ADDRESS",
+        "start": 37,
+        "end": 65,
+        "value": "beata.nowakowski@outlook.com"
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "text": "Stopa procentowa kredytu wynosi 7.5% w skali roku, a prowizja 2% od kwoty kredytu.",
+    "entities": []
+  },
+  {
+    "id": 71,
+    "text": "System bankowości elektronicznej będzie niedostępny w dniach 25-26 marca z powodu prac serwisowych.",
+    "entities": []
+  },
+  {
+    "id": 72,
+    "text": "Wpłata gotówkowa 15 000 PLN od klienta Ewa Nowakowski (PESEL 76102103167) na rachunek PL 80 1540 4745 8699 9600 6670 5981.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 39,
+        "end": 53,
+        "value": "Ewa Nowakowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 61,
+        "end": 72,
+        "value": "76102103167"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 86,
+        "end": 121,
+        "value": "PL 80 1540 4745 8699 9600 6670 5981"
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "text": "Dokumentacja DORA: dostawca AI przetwarza dane klientów, w tym Małgorzata Kowalski, PESEL 68072863064.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 63,
+        "end": 82,
+        "value": "Małgorzata Kowalski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 90,
+        "end": 101,
+        "value": "68072863064"
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "text": "Klient Rafał Kowalczyk (PESEL: 66121278270) złożył wniosek o kredyt hipoteczny na kwotę 450 000 PLN.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 7,
+        "end": 22,
+        "value": "Rafał Kowalczyk"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 31,
+        "end": 42,
+        "value": "66121278270"
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "text": "Bank oferuje konto oszczędnościowe z oprocentowaniem 4.5% dla nowych klientów.",
+    "entities": []
+  },
+  {
+    "id": 76,
+    "text": "W ramach procesu KYC zweryfikowano dane klienta Dariusz Kwiatkowski, PESEL 59101714358, adres: ul. Długa 14, Bydgoszcz.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 48,
+        "end": 67,
+        "value": "Dariusz Kwiatkowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 75,
+        "end": 86,
+        "value": "59101714358"
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "text": "Wpłata gotówkowa 15 000 PLN od klienta Justyna Pawłowski (PESEL 99070584127) na rachunek PL 22 1090 9380 3436 8633 6702 7946.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 39,
+        "end": 56,
+        "value": "Justyna Pawłowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 64,
+        "end": 75,
+        "value": "99070584127"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 89,
+        "end": 124,
+        "value": "PL 22 1090 9380 3436 8633 6702 7946"
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "text": "Regulamin promocji obowiązuje od 1 stycznia 2026 do 31 marca 2026 roku.",
+    "entities": []
+  },
+  {
+    "id": 79,
+    "text": "System bankowości elektronicznej będzie niedostępny w dniach 25-26 marca z powodu prac serwisowych.",
+    "entities": []
+  },
+  {
+    "id": 80,
+    "text": "Raport kwartalny wskazuje na wzrost aktywów o 12% rok do roku.",
+    "entities": []
+  },
+  {
+    "id": 81,
+    "text": "Godziny otwarcia oddziału: poniedziałek-piątek 9:00-17:00, sobota 9:00-13:00.",
+    "entities": []
+  },
+  {
+    "id": 82,
+    "text": "Regulamin promocji obowiązuje od 1 stycznia 2026 do 31 marca 2026 roku.",
+    "entities": []
+  },
+  {
+    "id": 83,
+    "text": "Stopa procentowa kredytu wynosi 7.5% w skali roku, a prowizja 2% od kwoty kredytu.",
+    "entities": []
+  },
+  {
+    "id": 84,
+    "text": "Kurs EUR/PLN na dzień 20.03.2026 wynosi 4.2850, a USD/PLN 3.9120.",
+    "entities": []
+  },
+  {
+    "id": 85,
+    "text": "Bank oferuje konto oszczędnościowe z oprocentowaniem 4.5% dla nowych klientów.",
+    "entities": []
+  },
+  {
+    "id": 86,
+    "text": "Zgłoszenie reklamacji od klienta Marcin Zieliński, tel. +48 640 415 747, dotyczące transakcji z dnia 15.03.2026.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 33,
+        "end": 49,
+        "value": "Marcin Zieliński"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 56,
+        "end": 71,
+        "value": "+48 640 415 747"
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "text": "Wniosek o kartę kredytową: Marek Zieliński, ul. Główna 127, Częstochowa, NIP 1208267736, tel. +48 754 019 380.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 27,
+        "end": 42,
+        "value": "Marek Zieliński"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 77,
+        "end": 87,
+        "value": "1208267736"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 94,
+        "end": 109,
+        "value": "+48 754 019 380"
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "text": "Klient Grzegorz Kowalski zamieszkały przy ul. Polna 61, Lublin, prosi o zmianę limitu karty.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 7,
+        "end": 24,
+        "value": "Grzegorz Kowalski"
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "text": "Dokumentacja DORA: dostawca AI przetwarza dane klientów, w tym Adam Woźniak, PESEL 87121901153.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 63,
+        "end": 75,
+        "value": "Adam Woźniak"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 83,
+        "end": 94,
+        "value": "87121901153"
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "text": "Proszę wysłać potwierdzenie na adres piotr.nowakowski@o2.pl lub zadzwonić pod numer 828-679-087.",
+    "entities": [
+      {
+        "type": "PL_PHONE",
+        "start": 84,
+        "end": 95,
+        "value": "828-679-087"
+      },
+      {
+        "type": "EMAIL_ADDRESS",
+        "start": 37,
+        "end": 59,
+        "value": "piotr.nowakowski@o2.pl"
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "text": "Godziny otwarcia oddziału: poniedziałek-piątek 9:00-17:00, sobota 9:00-13:00.",
+    "entities": []
+  },
+  {
+    "id": 92,
+    "text": "Rachunek bankowy PL 98 1020 7734 5171 7635 3094 2172 należy do Andrzej Mazur (PESEL 72120355416).",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 63,
+        "end": 76,
+        "value": "Andrzej Mazur"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 84,
+        "end": 95,
+        "value": "72120355416"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 17,
+        "end": 52,
+        "value": "PL 98 1020 7734 5171 7635 3094 2172"
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "text": "Nowa polityka zarządzania ryzykiem operacyjnym wchodzi w życie z dniem 1 kwietnia 2026.",
+    "entities": []
+  },
+  {
+    "id": 94,
+    "text": "Faktura VAT wystawiona na NIP 119-079-03-06 dla Monika Kowalczyk, adres email: mkowalczyk@outlook.com.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 48,
+        "end": 64,
+        "value": "Monika Kowalczyk"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 30,
+        "end": 43,
+        "value": "119-079-03-06"
+      },
+      {
+        "type": "EMAIL_ADDRESS",
+        "start": 79,
+        "end": 101,
+        "value": "mkowalczyk@outlook.com"
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "text": "Faktura VAT wystawiona na NIP 873-342-70-81 dla Elżbieta Kowalski, adres email: ekowalski@wp.pl.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 48,
+        "end": 65,
+        "value": "Elżbieta Kowalski"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 30,
+        "end": 43,
+        "value": "873-342-70-81"
+      },
+      {
+        "type": "EMAIL_ADDRESS",
+        "start": 80,
+        "end": 95,
+        "value": "ekowalski@wp.pl"
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "text": "Proszę o przelew na konto PL43154035553763011885569064 dla klienta Patrycja Pawłowski.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 67,
+        "end": 85,
+        "value": "Patrycja Pawłowski"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 26,
+        "end": 54,
+        "value": "PL43154035553763011885569064"
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "text": "Kurs EUR/PLN na dzień 20.03.2026 wynosi 4.2850, a USD/PLN 3.9120.",
+    "entities": []
+  },
+  {
+    "id": 98,
+    "text": "Godziny otwarcia oddziału: poniedziałek-piątek 9:00-17:00, sobota 9:00-13:00.",
+    "entities": []
+  },
+  {
+    "id": 99,
+    "text": "Dzień dobry, jestem Adam Lewandowski i chciałbym otworzyć rachunek bieżący. Mój PESEL to 73061404698.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 20,
+        "end": 36,
+        "value": "Adam Lewandowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 89,
+        "end": 100,
+        "value": "73061404698"
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "text": "Nowa polityka zarządzania ryzykiem operacyjnym wchodzi w życie z dniem 1 kwietnia 2026.",
+    "entities": []
+  },
+  {
+    "id": 101,
+    "text": "Stopa procentowa kredytu wynosi 7.5% w skali roku, a prowizja 2% od kwoty kredytu.",
+    "entities": []
+  },
+  {
+    "id": 102,
+    "text": "Faktura VAT wystawiona na NIP 886-008-48-45 dla Agnieszka Nowak, adres email: anowak@o2.pl.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 48,
+        "end": 63,
+        "value": "Agnieszka Nowak"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 30,
+        "end": 43,
+        "value": "886-008-48-45"
+      },
+      {
+        "type": "EMAIL_ADDRESS",
+        "start": 78,
+        "end": 90,
+        "value": "anowak@o2.pl"
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "text": "Raport do GIIF: klient Krystyna Zieliński (NIP: 7002176592) wykonał serię transakcji gotówkowych.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 23,
+        "end": 41,
+        "value": "Krystyna Zieliński"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 48,
+        "end": 58,
+        "value": "7002176592"
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "text": "Klient Maciej Kowalczyk (PESEL: 98122740711) złożył wniosek o kredyt hipoteczny na kwotę 450 000 PLN.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 7,
+        "end": 23,
+        "value": "Maciej Kowalczyk"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 32,
+        "end": 43,
+        "value": "98122740711"
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "text": "Raport do GIIF: klient Zofia Jankowski (NIP: 265-511-04-72) wykonał serię transakcji gotówkowych.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 23,
+        "end": 38,
+        "value": "Zofia Jankowski"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 45,
+        "end": 58,
+        "value": "265-511-04-72"
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "text": "Weryfikacja tożsamości klienta Adam Jankowski, numer PESEL 50051439715, zakończona pozytywnie.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 31,
+        "end": 45,
+        "value": "Adam Jankowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 59,
+        "end": 70,
+        "value": "50051439715"
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "text": "Raport do GIIF: klient Patrycja Jankowski (NIP: 3752654792) wykonał serię transakcji gotówkowych.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 23,
+        "end": 41,
+        "value": "Patrycja Jankowski"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 48,
+        "end": 58,
+        "value": "3752654792"
+      }
+    ]
+  },
+  {
+    "id": 108,
+    "text": "Bank oferuje konto oszczędnościowe z oprocentowaniem 4.5% dla nowych klientów.",
+    "entities": []
+  },
+  {
+    "id": 109,
+    "text": "Rachunek bankowy PL 08 1140 3965 1332 4379 1333 5919 należy do Magdalena Wiśniewski (PESEL 02272251128).",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 63,
+        "end": 83,
+        "value": "Magdalena Wiśniewski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 91,
+        "end": 102,
+        "value": "02272251128"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 17,
+        "end": 52,
+        "value": "PL 08 1140 3965 1332 4379 1333 5919"
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "text": "Numer NIP firmy klienta: 9825071468. Kontakt telefoniczny: 512 545 738.",
+    "entities": [
+      {
+        "type": "PL_NIP",
+        "start": 25,
+        "end": 35,
+        "value": "9825071468"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 59,
+        "end": 70,
+        "value": "512 545 738"
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "text": "W ramach procesu KYC zweryfikowano dane klienta Maria Wójcik, PESEL 51062111120, adres: ul. Sienkiewicza 84, Gdańsk.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 48,
+        "end": 60,
+        "value": "Maria Wójcik"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 68,
+        "end": 79,
+        "value": "51062111120"
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "text": "Rachunek bankowy PL 35 1870 6431 2057 8244 3189 4756 należy do Elżbieta Krawczyk (PESEL 83111161163).",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 63,
+        "end": 80,
+        "value": "Elżbieta Krawczyk"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 88,
+        "end": 99,
+        "value": "83111161163"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 17,
+        "end": 52,
+        "value": "PL 35 1870 6431 2057 8244 3189 4756"
+      }
+    ]
+  },
+  {
+    "id": 113,
+    "text": "Bank oferuje konto oszczędnościowe z oprocentowaniem 4.5% dla nowych klientów.",
+    "entities": []
+  },
+  {
+    "id": 114,
+    "text": "Stopa procentowa kredytu wynosi 7.5% w skali roku, a prowizja 2% od kwoty kredytu.",
+    "entities": []
+  },
+  {
+    "id": 115,
+    "text": "Klient Robert Woźniak zamieszkały przy ul. Główna 118, Gdańsk, prosi o zmianę limitu karty.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 7,
+        "end": 21,
+        "value": "Robert Woźniak"
+      }
+    ]
+  },
+  {
+    "id": 116,
+    "text": "Wpłata gotówkowa 15 000 PLN od klienta Robert Grabowski (PESEL 82021911653) na rachunek PL92154060100749591007641177.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 39,
+        "end": 55,
+        "value": "Robert Grabowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 63,
+        "end": 74,
+        "value": "82021911653"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 88,
+        "end": 116,
+        "value": "PL92154060100749591007641177"
+      }
+    ]
+  },
+  {
+    "id": 117,
+    "text": "Notatka: klient Beata Kamiński z Lublin potrzebuje nowego tokenu do bankowości elektronicznej.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 16,
+        "end": 30,
+        "value": "Beata Kamiński"
+      }
+    ]
+  },
+  {
+    "id": 118,
+    "text": "Dokumentacja DORA: dostawca AI przetwarza dane klientów, w tym Adam Nowakowski, PESEL 50120374877.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 63,
+        "end": 78,
+        "value": "Adam Nowakowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 86,
+        "end": 97,
+        "value": "50120374877"
+      }
+    ]
+  },
+  {
+    "id": 119,
+    "text": "Stopa procentowa kredytu wynosi 7.5% w skali roku, a prowizja 2% od kwoty kredytu.",
+    "entities": []
+  },
+  {
+    "id": 120,
+    "text": "Proszę o kontakt z Elżbieta Wiśniewski pod numerem 505 162 713 w sprawie wniosku kredytowego nr 2026/03/1847.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 19,
+        "end": 38,
+        "value": "Elżbieta Wiśniewski"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 51,
+        "end": 62,
+        "value": "505 162 713"
+      }
+    ]
+  },
+  {
+    "id": 121,
+    "text": "Proszę o kontakt z Agnieszka Kowalczyk pod numerem 852-341-389 w sprawie wniosku kredytowego nr 2026/03/1847.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 19,
+        "end": 38,
+        "value": "Agnieszka Kowalczyk"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 51,
+        "end": 62,
+        "value": "852-341-389"
+      }
+    ]
+  },
+  {
+    "id": 122,
+    "text": "Wniosek o kartę kredytową: Jakub Woźniak, ul. Krótka 129, Białystok, NIP 918-055-26-96, tel. +48 671 091 043.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 27,
+        "end": 40,
+        "value": "Jakub Woźniak"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 73,
+        "end": 86,
+        "value": "918-055-26-96"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 93,
+        "end": 108,
+        "value": "+48 671 091 043"
+      }
+    ]
+  },
+  {
+    "id": 123,
+    "text": "System bankowości elektronicznej będzie niedostępny w dniach 25-26 marca z powodu prac serwisowych.",
+    "entities": []
+  },
+  {
+    "id": 124,
+    "text": "Audytor prosi o udostępnienie danych klienta Dorota Wiśniewski: PESEL 90091863020, nr konta PL41114013691423525291626197.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 45,
+        "end": 62,
+        "value": "Dorota Wiśniewski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 70,
+        "end": 81,
+        "value": "90091863020"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 92,
+        "end": 120,
+        "value": "PL41114013691423525291626197"
+      }
+    ]
+  },
+  {
+    "id": 125,
+    "text": "Godziny otwarcia oddziału: poniedziałek-piątek 9:00-17:00, sobota 9:00-13:00.",
+    "entities": []
+  },
+  {
+    "id": 126,
+    "text": "Numer NIP firmy klienta: 8507925240. Kontakt telefoniczny: 538 000 307.",
+    "entities": [
+      {
+        "type": "PL_NIP",
+        "start": 25,
+        "end": 35,
+        "value": "8507925240"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 59,
+        "end": 70,
+        "value": "538 000 307"
+      }
+    ]
+  },
+  {
+    "id": 127,
+    "text": "Faktura VAT wystawiona na NIP 061-744-51-81 dla Aleksandra Dąbrowski, adres email: aleksandra.dabrowski@yahoo.com.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 48,
+        "end": 68,
+        "value": "Aleksandra Dąbrowski"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 30,
+        "end": 43,
+        "value": "061-744-51-81"
+      },
+      {
+        "type": "EMAIL_ADDRESS",
+        "start": 83,
+        "end": 113,
+        "value": "aleksandra.dabrowski@yahoo.com"
+      }
+    ]
+  },
+  {
+    "id": 128,
+    "text": "Audytor prosi o udostępnienie danych klienta Beata Kozłowski: PESEL 90120197342, nr konta PL 86 1090 6164 5539 6218 7697 4553.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 45,
+        "end": 60,
+        "value": "Beata Kozłowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 68,
+        "end": 79,
+        "value": "90120197342"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 90,
+        "end": 125,
+        "value": "PL 86 1090 6164 5539 6218 7697 4553"
+      }
+    ]
+  },
+  {
+    "id": 129,
+    "text": "Zgłoszenie reklamacji od klienta Ewa Kowalczyk, tel. 790 352 135, dotyczące transakcji z dnia 15.03.2026.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 33,
+        "end": 46,
+        "value": "Ewa Kowalczyk"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 53,
+        "end": 64,
+        "value": "790 352 135"
+      }
+    ]
+  },
+  {
+    "id": 130,
+    "text": "Klient Kamil Grabowski (PESEL: 97090809677) złożył wniosek o kredyt hipoteczny na kwotę 450 000 PLN.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 7,
+        "end": 22,
+        "value": "Kamil Grabowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 31,
+        "end": 42,
+        "value": "97090809677"
+      }
+    ]
+  },
+  {
+    "id": 131,
+    "text": "Dzień dobry, jestem Aleksandra Kamiński i chciałbym otworzyć rachunek bieżący. Mój PESEL to 72040628144.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 20,
+        "end": 39,
+        "value": "Aleksandra Kamiński"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 92,
+        "end": 103,
+        "value": "72040628144"
+      }
+    ]
+  },
+  {
+    "id": 132,
+    "text": "Wniosek o kartę kredytową: Elżbieta Kowalski, ul. Leśna 10, Gdańsk, NIP 480-396-52-27, tel. +48 759 059 929.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 27,
+        "end": 44,
+        "value": "Elżbieta Kowalski"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 72,
+        "end": 85,
+        "value": "480-396-52-27"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 92,
+        "end": 107,
+        "value": "+48 759 059 929"
+      }
+    ]
+  },
+  {
+    "id": 133,
+    "text": "Weryfikacja tożsamości klienta Patrycja Zieliński, numer PESEL 51091600040, zakończona pozytywnie.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 31,
+        "end": 49,
+        "value": "Patrycja Zieliński"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 63,
+        "end": 74,
+        "value": "51091600040"
+      }
+    ]
+  },
+  {
+    "id": 134,
+    "text": "Bank oferuje konto oszczędnościowe z oprocentowaniem 4.5% dla nowych klientów.",
+    "entities": []
+  },
+  {
+    "id": 135,
+    "text": "Wniosek o kartę kredytową: Marek Nowakowski, ul. Leśna 3, Katowice, NIP 9690295933, tel. 572-513-552.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 27,
+        "end": 43,
+        "value": "Marek Nowakowski"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 72,
+        "end": 82,
+        "value": "9690295933"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 89,
+        "end": 100,
+        "value": "572-513-552"
+      }
+    ]
+  },
+  {
+    "id": 136,
+    "text": "Zgłoszenie reklamacji od klienta Katarzyna Kozłowski, tel. +48 627 104 054, dotyczące transakcji z dnia 15.03.2026.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 33,
+        "end": 52,
+        "value": "Katarzyna Kozłowski"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 59,
+        "end": 74,
+        "value": "+48 627 104 054"
+      }
+    ]
+  },
+  {
+    "id": 137,
+    "text": "Notatka: klient Piotr Dąbrowski z Toruń potrzebuje nowego tokenu do bankowości elektronicznej.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 16,
+        "end": 31,
+        "value": "Piotr Dąbrowski"
+      }
+    ]
+  },
+  {
+    "id": 138,
+    "text": "Klient Magdalena Wiśniewski (PESEL: 80021080366) złożył wniosek o kredyt hipoteczny na kwotę 450 000 PLN.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 7,
+        "end": 27,
+        "value": "Magdalena Wiśniewski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 36,
+        "end": 47,
+        "value": "80021080366"
+      }
+    ]
+  },
+  {
+    "id": 139,
+    "text": "Nowa polityka zarządzania ryzykiem operacyjnym wchodzi w życie z dniem 1 kwietnia 2026.",
+    "entities": []
+  },
+  {
+    "id": 140,
+    "text": "Raport do GIIF: klient Rafał Grabowski (NIP: 089-899-21-75) wykonał serię transakcji gotówkowych.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 23,
+        "end": 38,
+        "value": "Rafał Grabowski"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 45,
+        "end": 58,
+        "value": "089-899-21-75"
+      }
+    ]
+  },
+  {
+    "id": 141,
+    "text": "Weryfikacja tożsamości klienta Dorota Grabowski, numer PESEL 70051746905, zakończona pozytywnie.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 31,
+        "end": 47,
+        "value": "Dorota Grabowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 61,
+        "end": 72,
+        "value": "70051746905"
+      }
+    ]
+  },
+  {
+    "id": 142,
+    "text": "W ramach procesu KYC zweryfikowano dane klienta Andrzej Krawczyk, PESEL 67060134559, adres: ul. Kościuszki 135, Częstochowa.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 48,
+        "end": 64,
+        "value": "Andrzej Krawczyk"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 72,
+        "end": 83,
+        "value": "67060134559"
+      }
+    ]
+  },
+  {
+    "id": 143,
+    "text": "Wpłata gotówkowa 15 000 PLN od klienta Ewa Lewandowski (PESEL 03210803366) na rachunek PL 72 1090 5904 3586 8418 8441 9048.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 39,
+        "end": 54,
+        "value": "Ewa Lewandowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 62,
+        "end": 73,
+        "value": "03210803366"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 87,
+        "end": 122,
+        "value": "PL 72 1090 5904 3586 8418 8441 9048"
+      }
+    ]
+  },
+  {
+    "id": 144,
+    "text": "Stopa procentowa kredytu wynosi 7.5% w skali roku, a prowizja 2% od kwoty kredytu.",
+    "entities": []
+  },
+  {
+    "id": 145,
+    "text": "Faktura VAT wystawiona na NIP 034-944-66-53 dla Michał Mazur, adres email: michal72@outlook.com.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 48,
+        "end": 60,
+        "value": "Michał Mazur"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 30,
+        "end": 43,
+        "value": "034-944-66-53"
+      },
+      {
+        "type": "EMAIL_ADDRESS",
+        "start": 75,
+        "end": 95,
+        "value": "michal72@outlook.com"
+      }
+    ]
+  },
+  {
+    "id": 146,
+    "text": "Dzień dobry, jestem Elżbieta Dąbrowski i chciałbym otworzyć rachunek bieżący. Mój PESEL to 05250967141.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 20,
+        "end": 38,
+        "value": "Elżbieta Dąbrowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 91,
+        "end": 102,
+        "value": "05250967141"
+      }
+    ]
+  },
+  {
+    "id": 147,
+    "text": "Stopa procentowa kredytu wynosi 7.5% w skali roku, a prowizja 2% od kwoty kredytu.",
+    "entities": []
+  },
+  {
+    "id": 148,
+    "text": "Weryfikacja tożsamości klienta Krystyna Woźniak, numer PESEL 76061226686, zakończona pozytywnie.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 31,
+        "end": 47,
+        "value": "Krystyna Woźniak"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 61,
+        "end": 72,
+        "value": "76061226686"
+      }
+    ]
+  },
+  {
+    "id": 149,
+    "text": "Wpłata gotówkowa 15 000 PLN od klienta Robert Wiśniewski (PESEL 58101464874) na rachunek PL 08 1240 7029 8600 0791 5583 7350.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 39,
+        "end": 56,
+        "value": "Robert Wiśniewski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 64,
+        "end": 75,
+        "value": "58101464874"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 89,
+        "end": 124,
+        "value": "PL 08 1240 7029 8600 0791 5583 7350"
+      }
+    ]
+  },
+  {
+    "id": 150,
+    "text": "Godziny otwarcia oddziału: poniedziałek-piątek 9:00-17:00, sobota 9:00-13:00.",
+    "entities": []
+  },
+  {
+    "id": 151,
+    "text": "Proszę wysłać potwierdzenie na adres adam7@gmail.com lub zadzwonić pod numer 564-890-901.",
+    "entities": [
+      {
+        "type": "PL_PHONE",
+        "start": 77,
+        "end": 88,
+        "value": "564-890-901"
+      },
+      {
+        "type": "EMAIL_ADDRESS",
+        "start": 37,
+        "end": 52,
+        "value": "adam7@gmail.com"
+      }
+    ]
+  },
+  {
+    "id": 152,
+    "text": "Raport do GIIF: klient Elżbieta Krawczyk (NIP: 499-261-89-16) wykonał serię transakcji gotówkowych.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 23,
+        "end": 40,
+        "value": "Elżbieta Krawczyk"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 47,
+        "end": 60,
+        "value": "499-261-89-16"
+      }
+    ]
+  },
+  {
+    "id": 153,
+    "text": "Rachunek bankowy PL 53 1020 9406 8900 9875 8693 8232 należy do Robert Dąbrowski (PESEL 65010168713).",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 63,
+        "end": 79,
+        "value": "Robert Dąbrowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 87,
+        "end": 98,
+        "value": "65010168713"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 17,
+        "end": 52,
+        "value": "PL 53 1020 9406 8900 9875 8693 8232"
+      }
+    ]
+  },
+  {
+    "id": 154,
+    "text": "Dokumentacja DORA: dostawca AI przetwarza dane klientów, w tym Michał Wiśniewski, PESEL 73060611679.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 63,
+        "end": 80,
+        "value": "Michał Wiśniewski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 88,
+        "end": 99,
+        "value": "73060611679"
+      }
+    ]
+  },
+  {
+    "id": 155,
+    "text": "Stopa procentowa kredytu wynosi 7.5% w skali roku, a prowizja 2% od kwoty kredytu.",
+    "entities": []
+  },
+  {
+    "id": 156,
+    "text": "W ramach procesu KYC zweryfikowano dane klienta Justyna Nowakowski, PESEL 96100897846, adres: ul. Ogrodowa 97, Bydgoszcz.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 48,
+        "end": 66,
+        "value": "Justyna Nowakowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 74,
+        "end": 85,
+        "value": "96100897846"
+      }
+    ]
+  },
+  {
+    "id": 157,
+    "text": "Raport do GIIF: klient Piotr Kwiatkowski (NIP: 6088019948) wykonał serię transakcji gotówkowych.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 23,
+        "end": 40,
+        "value": "Piotr Kwiatkowski"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 47,
+        "end": 57,
+        "value": "6088019948"
+      }
+    ]
+  },
+  {
+    "id": 158,
+    "text": "Numer NIP firmy klienta: 7261493318. Kontakt telefoniczny: +48 837 351 609.",
+    "entities": [
+      {
+        "type": "PL_NIP",
+        "start": 25,
+        "end": 35,
+        "value": "7261493318"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 59,
+        "end": 74,
+        "value": "+48 837 351 609"
+      }
+    ]
+  },
+  {
+    "id": 159,
+    "text": "Proszę wysłać potwierdzenie na adres wojciech92@outlook.com lub zadzwonić pod numer 747-226-984.",
+    "entities": [
+      {
+        "type": "PL_PHONE",
+        "start": 84,
+        "end": 95,
+        "value": "747-226-984"
+      },
+      {
+        "type": "EMAIL_ADDRESS",
+        "start": 37,
+        "end": 59,
+        "value": "wojciech92@outlook.com"
+      }
+    ]
+  },
+  {
+    "id": 160,
+    "text": "Wniosek o kartę kredytową: Łukasz Kowalczyk, ul. Sienkiewicza 116, Kraków, NIP 996-846-08-16, tel. +48 600 342 442.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 27,
+        "end": 43,
+        "value": "Łukasz Kowalczyk"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 79,
+        "end": 92,
+        "value": "996-846-08-16"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 99,
+        "end": 114,
+        "value": "+48 600 342 442"
+      }
+    ]
+  },
+  {
+    "id": 161,
+    "text": "Numer NIP firmy klienta: 5800439734. Kontakt telefoniczny: 798-933-472.",
+    "entities": [
+      {
+        "type": "PL_NIP",
+        "start": 25,
+        "end": 35,
+        "value": "5800439734"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 59,
+        "end": 70,
+        "value": "798-933-472"
+      }
+    ]
+  },
+  {
+    "id": 162,
+    "text": "Audytor prosi o udostępnienie danych klienta Elżbieta Kowalczyk: PESEL 60102826102, nr konta PL 90 2490 7640 0719 5021 7624 5920.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 45,
+        "end": 63,
+        "value": "Elżbieta Kowalczyk"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 71,
+        "end": 82,
+        "value": "60102826102"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 93,
+        "end": 128,
+        "value": "PL 90 2490 7640 0719 5021 7624 5920"
+      }
+    ]
+  },
+  {
+    "id": 163,
+    "text": "Regulamin promocji obowiązuje od 1 stycznia 2026 do 31 marca 2026 roku.",
+    "entities": []
+  },
+  {
+    "id": 164,
+    "text": "W ramach procesu KYC zweryfikowano dane klienta Magdalena Lewandowski, PESEL 98101748688, adres: ul. Piłsudskiego 43, Łódź.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 48,
+        "end": 69,
+        "value": "Magdalena Lewandowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 77,
+        "end": 88,
+        "value": "98101748688"
+      }
+    ]
+  },
+  {
+    "id": 165,
+    "text": "System bankowości elektronicznej będzie niedostępny w dniach 25-26 marca z powodu prac serwisowych.",
+    "entities": []
+  },
+  {
+    "id": 166,
+    "text": "Notatka: klient Piotr Lewandowski z Warszawa potrzebuje nowego tokenu do bankowości elektronicznej.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 16,
+        "end": 33,
+        "value": "Piotr Lewandowski"
+      }
+    ]
+  },
+  {
+    "id": 167,
+    "text": "Notatka: klient Patrycja Wiśniewski z Łódź potrzebuje nowego tokenu do bankowości elektronicznej.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 16,
+        "end": 35,
+        "value": "Patrycja Wiśniewski"
+      }
+    ]
+  },
+  {
+    "id": 168,
+    "text": "Godziny otwarcia oddziału: poniedziałek-piątek 9:00-17:00, sobota 9:00-13:00.",
+    "entities": []
+  },
+  {
+    "id": 169,
+    "text": "Godziny otwarcia oddziału: poniedziałek-piątek 9:00-17:00, sobota 9:00-13:00.",
+    "entities": []
+  },
+  {
+    "id": 170,
+    "text": "Godziny otwarcia oddziału: poniedziałek-piątek 9:00-17:00, sobota 9:00-13:00.",
+    "entities": []
+  },
+  {
+    "id": 171,
+    "text": "Alert AML: transakcja na konto PL77116018770979775894921558 od klienta Justyna Kowalczyk przekracza próg raportowania.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 71,
+        "end": 88,
+        "value": "Justyna Kowalczyk"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 31,
+        "end": 59,
+        "value": "PL77116018770979775894921558"
+      }
+    ]
+  },
+  {
+    "id": 172,
+    "text": "Bank oferuje konto oszczędnościowe z oprocentowaniem 4.5% dla nowych klientów.",
+    "entities": []
+  },
+  {
+    "id": 173,
+    "text": "Wpłata gotówkowa 15 000 PLN od klienta Zofia Kozłowski (PESEL 01261417204) na rachunek PL27249040333990655057593724.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 39,
+        "end": 54,
+        "value": "Zofia Kozłowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 62,
+        "end": 73,
+        "value": "01261417204"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 87,
+        "end": 115,
+        "value": "PL27249040333990655057593724"
+      }
+    ]
+  },
+  {
+    "id": 174,
+    "text": "Klient Jan Nowakowski (PESEL: 87072560436) złożył wniosek o kredyt hipoteczny na kwotę 450 000 PLN.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 7,
+        "end": 21,
+        "value": "Jan Nowakowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 30,
+        "end": 41,
+        "value": "87072560436"
+      }
+    ]
+  },
+  {
+    "id": 175,
+    "text": "Alert AML: transakcja na konto PL 60 1160 8485 6991 2634 1664 5693 od klienta Karolina Zieliński przekracza próg raportowania.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 78,
+        "end": 96,
+        "value": "Karolina Zieliński"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 31,
+        "end": 66,
+        "value": "PL 60 1160 8485 6991 2634 1664 5693"
+      }
+    ]
+  },
+  {
+    "id": 176,
+    "text": "Wniosek o kartę kredytową: Agnieszka Kwiatkowski, ul. Kościuszki 67, Kraków, NIP 136-517-77-34, tel. 803-029-922.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 27,
+        "end": 48,
+        "value": "Agnieszka Kwiatkowski"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 81,
+        "end": 94,
+        "value": "136-517-77-34"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 101,
+        "end": 112,
+        "value": "803-029-922"
+      }
+    ]
+  },
+  {
+    "id": 177,
+    "text": "Klient Jakub Pawłowski zamieszkały przy ul. Kolejowa 39, Radom, prosi o zmianę limitu karty.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 7,
+        "end": 22,
+        "value": "Jakub Pawłowski"
+      }
+    ]
+  },
+  {
+    "id": 178,
+    "text": "Wniosek o kartę kredytową: Karolina Pawłowski, ul. Słowackiego 49, Radom, NIP 6865086374, tel. +48 859 916 247.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 27,
+        "end": 45,
+        "value": "Karolina Pawłowski"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 78,
+        "end": 88,
+        "value": "6865086374"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 95,
+        "end": 110,
+        "value": "+48 859 916 247"
+      }
+    ]
+  },
+  {
+    "id": 179,
+    "text": "Klient Jan Nowakowski (PESEL: 83021700775) złożył wniosek o kredyt hipoteczny na kwotę 450 000 PLN.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 7,
+        "end": 21,
+        "value": "Jan Nowakowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 30,
+        "end": 41,
+        "value": "83021700775"
+      }
+    ]
+  },
+  {
+    "id": 180,
+    "text": "Godziny otwarcia oddziału: poniedziałek-piątek 9:00-17:00, sobota 9:00-13:00.",
+    "entities": []
+  },
+  {
+    "id": 181,
+    "text": "Dane do przelewu: Krzysztof Zieliński, IBAN: PL83154065626096756697504966, tytuł: opłata za usługę doradztwa.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 18,
+        "end": 37,
+        "value": "Krzysztof Zieliński"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 45,
+        "end": 73,
+        "value": "PL83154065626096756697504966"
+      }
+    ]
+  },
+  {
+    "id": 182,
+    "text": "Stopa procentowa kredytu wynosi 7.5% w skali roku, a prowizja 2% od kwoty kredytu.",
+    "entities": []
+  },
+  {
+    "id": 183,
+    "text": "Dzień dobry, jestem Ewa Piotrowski i chciałbym otworzyć rachunek bieżący. Mój PESEL to 68040280286.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 20,
+        "end": 34,
+        "value": "Ewa Piotrowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 87,
+        "end": 98,
+        "value": "68040280286"
+      }
+    ]
+  },
+  {
+    "id": 184,
+    "text": "Dokumentacja DORA: dostawca AI przetwarza dane klientów, w tym Maciej Nowak, PESEL 66031451811.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 63,
+        "end": 75,
+        "value": "Maciej Nowak"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 83,
+        "end": 94,
+        "value": "66031451811"
+      }
+    ]
+  },
+  {
+    "id": 185,
+    "text": "Audytor prosi o udostępnienie danych klienta Dariusz Grabowski: PESEL 50122726931, nr konta PL41114015231369610704967797.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 45,
+        "end": 62,
+        "value": "Dariusz Grabowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 70,
+        "end": 81,
+        "value": "50122726931"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 92,
+        "end": 120,
+        "value": "PL41114015231369610704967797"
+      }
+    ]
+  },
+  {
+    "id": 186,
+    "text": "Wniosek o kartę kredytową: Beata Kowalski, ul. Mickiewicza 69, Lublin, NIP 7808562719, tel. 850 036 915.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 27,
+        "end": 41,
+        "value": "Beata Kowalski"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 75,
+        "end": 85,
+        "value": "7808562719"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 92,
+        "end": 103,
+        "value": "850 036 915"
+      }
+    ]
+  },
+  {
+    "id": 187,
+    "text": "Dzień dobry, jestem Adam Kozłowski i chciałbym otworzyć rachunek bieżący. Mój PESEL to 61081421577.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 20,
+        "end": 34,
+        "value": "Adam Kozłowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 87,
+        "end": 98,
+        "value": "61081421577"
+      }
+    ]
+  },
+  {
+    "id": 188,
+    "text": "Proszę o przelew na konto PL 70 1060 5483 6502 5128 8236 7136 dla klienta Barbara Kowalski.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 74,
+        "end": 90,
+        "value": "Barbara Kowalski"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 26,
+        "end": 61,
+        "value": "PL 70 1060 5483 6502 5128 8236 7136"
+      }
+    ]
+  },
+  {
+    "id": 189,
+    "text": "Stopa procentowa kredytu wynosi 7.5% w skali roku, a prowizja 2% od kwoty kredytu.",
+    "entities": []
+  },
+  {
+    "id": 190,
+    "text": "Kurs EUR/PLN na dzień 20.03.2026 wynosi 4.2850, a USD/PLN 3.9120.",
+    "entities": []
+  },
+  {
+    "id": 191,
+    "text": "W ramach procesu KYC zweryfikowano dane klienta Patrycja Nowakowski, PESEL 75020316543, adres: ul. Piłsudskiego 68, Łódź.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 48,
+        "end": 67,
+        "value": "Patrycja Nowakowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 75,
+        "end": 86,
+        "value": "75020316543"
+      }
+    ]
+  },
+  {
+    "id": 192,
+    "text": "Wniosek o kartę kredytową: Dorota Woźniak, ul. Leśna 79, Łódź, NIP 5577848721, tel. 699 796 884.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 27,
+        "end": 41,
+        "value": "Dorota Woźniak"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 67,
+        "end": 77,
+        "value": "5577848721"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 84,
+        "end": 95,
+        "value": "699 796 884"
+      }
+    ]
+  },
+  {
+    "id": 193,
+    "text": "Alert AML: transakcja na konto PL 03 2490 4698 9639 4848 8041 1500 od klienta Agnieszka Woźniak przekracza próg raportowania.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 78,
+        "end": 95,
+        "value": "Agnieszka Woźniak"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 31,
+        "end": 66,
+        "value": "PL 03 2490 4698 9639 4848 8041 1500"
+      }
+    ]
+  },
+  {
+    "id": 194,
+    "text": "Proszę o kontakt z Wojciech Szymański pod numerem 742 703 120 w sprawie wniosku kredytowego nr 2026/03/1847.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 19,
+        "end": 37,
+        "value": "Wojciech Szymański"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 50,
+        "end": 61,
+        "value": "742 703 120"
+      }
+    ]
+  },
+  {
+    "id": 195,
+    "text": "Alert AML: transakcja na konto PL 93 1020 8899 3271 4829 0359 5527 od klienta Maria Dąbrowski przekracza próg raportowania.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 78,
+        "end": 93,
+        "value": "Maria Dąbrowski"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 31,
+        "end": 66,
+        "value": "PL 93 1020 8899 3271 4829 0359 5527"
+      }
+    ]
+  },
+  {
+    "id": 196,
+    "text": "Klient Maciej Wójcik zamieszkały przy ul. Słowackiego 11, Poznań, prosi o zmianę limitu karty.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 7,
+        "end": 20,
+        "value": "Maciej Wójcik"
+      }
+    ]
+  },
+  {
+    "id": 197,
+    "text": "Dzień dobry, jestem Wojciech Woźniak i chciałbym otworzyć rachunek bieżący. Mój PESEL to 84121619497.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 20,
+        "end": 36,
+        "value": "Wojciech Woźniak"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 89,
+        "end": 100,
+        "value": "84121619497"
+      }
+    ]
+  },
+  {
+    "id": 198,
+    "text": "Nowa polityka zarządzania ryzykiem operacyjnym wchodzi w życie z dniem 1 kwietnia 2026.",
+    "entities": []
+  },
+  {
+    "id": 199,
+    "text": "Raport do GIIF: klient Karolina Grabowski (NIP: 022-031-73-19) wykonał serię transakcji gotówkowych.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 23,
+        "end": 41,
+        "value": "Karolina Grabowski"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 48,
+        "end": 61,
+        "value": "022-031-73-19"
+      }
+    ]
+  },
+  {
+    "id": 200,
+    "text": "Dokumentacja DORA: dostawca AI przetwarza dane klientów, w tym Andrzej Kozłowski, PESEL 85121484151.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 63,
+        "end": 80,
+        "value": "Andrzej Kozłowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 88,
+        "end": 99,
+        "value": "85121484151"
+      }
+    ]
+  },
+  {
+    "id": 201,
+    "text": "Klient Wojciech Jankowski zamieszkały przy ul. Marszałkowska 77, Białystok, prosi o zmianę limitu karty.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 7,
+        "end": 25,
+        "value": "Wojciech Jankowski"
+      }
+    ]
+  },
+  {
+    "id": 202,
+    "text": "Faktura VAT wystawiona na NIP 752-245-93-33 dla Joanna Nowak, adres email: joanna89@yahoo.com.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 48,
+        "end": 60,
+        "value": "Joanna Nowak"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 30,
+        "end": 43,
+        "value": "752-245-93-33"
+      },
+      {
+        "type": "EMAIL_ADDRESS",
+        "start": 75,
+        "end": 93,
+        "value": "joanna89@yahoo.com"
+      }
+    ]
+  },
+  {
+    "id": 203,
+    "text": "Proszę o przelew na konto PL66124068244084182199847026 dla klienta Maciej Jankowski.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 67,
+        "end": 83,
+        "value": "Maciej Jankowski"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 26,
+        "end": 54,
+        "value": "PL66124068244084182199847026"
+      }
+    ]
+  },
+  {
+    "id": 204,
+    "text": "Dane do przelewu: Katarzyna Krawczyk, IBAN: PL 95 1140 1393 9040 0402 8634 6812, tytuł: opłata za usługę doradztwa.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 18,
+        "end": 36,
+        "value": "Katarzyna Krawczyk"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 44,
+        "end": 79,
+        "value": "PL 95 1140 1393 9040 0402 8634 6812"
+      }
+    ]
+  },
+  {
+    "id": 205,
+    "text": "Alert AML: transakcja na konto PL81187023890808443585902080 od klienta Jan Woźniak przekracza próg raportowania.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 71,
+        "end": 82,
+        "value": "Jan Woźniak"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 31,
+        "end": 59,
+        "value": "PL81187023890808443585902080"
+      }
+    ]
+  },
+  {
+    "id": 206,
+    "text": "Wniosek o kartę kredytową: Tomasz Nowak, ul. Ogrodowa 6, Sosnowiec, NIP 9407016455, tel. 546-368-157.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 27,
+        "end": 39,
+        "value": "Tomasz Nowak"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 72,
+        "end": 82,
+        "value": "9407016455"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 89,
+        "end": 100,
+        "value": "546-368-157"
+      }
+    ]
+  },
+  {
+    "id": 207,
+    "text": "Proszę o przelew na konto PL 47 1090 5681 6339 5035 1700 9779 dla klienta Justyna Woźniak.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 74,
+        "end": 89,
+        "value": "Justyna Woźniak"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 26,
+        "end": 61,
+        "value": "PL 47 1090 5681 6339 5035 1700 9779"
+      }
+    ]
+  },
+  {
+    "id": 208,
+    "text": "Wniosek o kartę kredytową: Beata Kowalczyk, ul. Główna 69, Warszawa, NIP 292-518-81-20, tel. +48 605 664 742.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 27,
+        "end": 42,
+        "value": "Beata Kowalczyk"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 73,
+        "end": 86,
+        "value": "292-518-81-20"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 93,
+        "end": 108,
+        "value": "+48 605 664 742"
+      }
+    ]
+  },
+  {
+    "id": 209,
+    "text": "Wniosek o kartę kredytową: Marek Pawłowski, ul. Parkowa 64, Sosnowiec, NIP 752-677-22-39, tel. 804 633 312.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 27,
+        "end": 42,
+        "value": "Marek Pawłowski"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 75,
+        "end": 88,
+        "value": "752-677-22-39"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 95,
+        "end": 106,
+        "value": "804 633 312"
+      }
+    ]
+  },
+  {
+    "id": 210,
+    "text": "Audytor prosi o udostępnienie danych klienta Maria Pawłowski: PESEL 97072432066, nr konta PL22187093709658589430130734.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 45,
+        "end": 60,
+        "value": "Maria Pawłowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 68,
+        "end": 79,
+        "value": "97072432066"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 90,
+        "end": 118,
+        "value": "PL22187093709658589430130734"
+      }
+    ]
+  },
+  {
+    "id": 211,
+    "text": "Bank oferuje konto oszczędnościowe z oprocentowaniem 4.5% dla nowych klientów.",
+    "entities": []
+  },
+  {
+    "id": 212,
+    "text": "Proszę wysłać potwierdzenie na adres kamil49@onet.pl lub zadzwonić pod numer 611-175-186.",
+    "entities": [
+      {
+        "type": "PL_PHONE",
+        "start": 77,
+        "end": 88,
+        "value": "611-175-186"
+      },
+      {
+        "type": "EMAIL_ADDRESS",
+        "start": 37,
+        "end": 52,
+        "value": "kamil49@onet.pl"
+      }
+    ]
+  },
+  {
+    "id": 213,
+    "text": "W ramach procesu KYC zweryfikowano dane klienta Tomasz Kamiński, PESEL 05230678715, adres: ul. Mickiewicza 141, Warszawa.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 48,
+        "end": 63,
+        "value": "Tomasz Kamiński"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 71,
+        "end": 82,
+        "value": "05230678715"
+      }
+    ]
+  },
+  {
+    "id": 214,
+    "text": "Zgłoszenie reklamacji od klienta Wojciech Lewandowski, tel. 679 501 455, dotyczące transakcji z dnia 15.03.2026.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 33,
+        "end": 53,
+        "value": "Wojciech Lewandowski"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 60,
+        "end": 71,
+        "value": "679 501 455"
+      }
+    ]
+  },
+  {
+    "id": 215,
+    "text": "Dane do przelewu: Elżbieta Dąbrowski, IBAN: PL94187009539528653935590862, tytuł: opłata za usługę doradztwa.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 18,
+        "end": 36,
+        "value": "Elżbieta Dąbrowski"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 44,
+        "end": 72,
+        "value": "PL94187009539528653935590862"
+      }
+    ]
+  },
+  {
+    "id": 216,
+    "text": "Klient Małgorzata Lewandowski (PESEL: 01301442304) złożył wniosek o kredyt hipoteczny na kwotę 450 000 PLN.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 7,
+        "end": 29,
+        "value": "Małgorzata Lewandowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 38,
+        "end": 49,
+        "value": "01301442304"
+      }
+    ]
+  },
+  {
+    "id": 217,
+    "text": "Proszę o kontakt z Adam Grabowski pod numerem 750 461 735 w sprawie wniosku kredytowego nr 2026/03/1847.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 19,
+        "end": 33,
+        "value": "Adam Grabowski"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 46,
+        "end": 57,
+        "value": "750 461 735"
+      }
+    ]
+  },
+  {
+    "id": 218,
+    "text": "Alert AML: transakcja na konto PL48154025246126982118094459 od klienta Marcin Wiśniewski przekracza próg raportowania.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 71,
+        "end": 88,
+        "value": "Marcin Wiśniewski"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 31,
+        "end": 59,
+        "value": "PL48154025246126982118094459"
+      }
+    ]
+  },
+  {
+    "id": 219,
+    "text": "W ramach procesu KYC zweryfikowano dane klienta Magdalena Szymański, PESEL 84062545105, adres: ul. Parkowa 13, Toruń.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 48,
+        "end": 67,
+        "value": "Magdalena Szymański"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 75,
+        "end": 86,
+        "value": "84062545105"
+      }
+    ]
+  },
+  {
+    "id": 220,
+    "text": "Numer NIP firmy klienta: 817-921-71-70. Kontakt telefoniczny: +48 873 329 456.",
+    "entities": [
+      {
+        "type": "PL_NIP",
+        "start": 25,
+        "end": 38,
+        "value": "817-921-71-70"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 62,
+        "end": 77,
+        "value": "+48 873 329 456"
+      }
+    ]
+  },
+  {
+    "id": 221,
+    "text": "Dzień dobry, jestem Karolina Kwiatkowski i chciałbym otworzyć rachunek bieżący. Mój PESEL to 04231078647.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 20,
+        "end": 40,
+        "value": "Karolina Kwiatkowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 93,
+        "end": 104,
+        "value": "04231078647"
+      }
+    ]
+  },
+  {
+    "id": 222,
+    "text": "Godziny otwarcia oddziału: poniedziałek-piątek 9:00-17:00, sobota 9:00-13:00.",
+    "entities": []
+  },
+  {
+    "id": 223,
+    "text": "Bank oferuje konto oszczędnościowe z oprocentowaniem 4.5% dla nowych klientów.",
+    "entities": []
+  },
+  {
+    "id": 224,
+    "text": "Wpłata gotówkowa 15 000 PLN od klienta Krzysztof Nowakowski (PESEL 88081156812) na rachunek PL58106028861253938919774363.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 39,
+        "end": 59,
+        "value": "Krzysztof Nowakowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 67,
+        "end": 78,
+        "value": "88081156812"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 92,
+        "end": 120,
+        "value": "PL58106028861253938919774363"
+      }
+    ]
+  },
+  {
+    "id": 225,
+    "text": "Kurs EUR/PLN na dzień 20.03.2026 wynosi 4.2850, a USD/PLN 3.9120.",
+    "entities": []
+  },
+  {
+    "id": 226,
+    "text": "Regulamin promocji obowiązuje od 1 stycznia 2026 do 31 marca 2026 roku.",
+    "entities": []
+  },
+  {
+    "id": 227,
+    "text": "Proszę o kontakt z Rafał Kozłowski pod numerem 856 666 832 w sprawie wniosku kredytowego nr 2026/03/1847.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 19,
+        "end": 34,
+        "value": "Rafał Kozłowski"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 47,
+        "end": 58,
+        "value": "856 666 832"
+      }
+    ]
+  },
+  {
+    "id": 228,
+    "text": "Nowa polityka zarządzania ryzykiem operacyjnym wchodzi w życie z dniem 1 kwietnia 2026.",
+    "entities": []
+  },
+  {
+    "id": 229,
+    "text": "Audytor prosi o udostępnienie danych klienta Agnieszka Kowalczyk: PESEL 50022101621, nr konta PL 92 1060 7155 1525 1606 4983 1176.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 45,
+        "end": 64,
+        "value": "Agnieszka Kowalczyk"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 72,
+        "end": 83,
+        "value": "50022101621"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 94,
+        "end": 129,
+        "value": "PL 92 1060 7155 1525 1606 4983 1176"
+      }
+    ]
+  },
+  {
+    "id": 230,
+    "text": "Wpłata gotówkowa 15 000 PLN od klienta Maria Nowakowski (PESEL 80121211585) na rachunek PL02106013119482925858228144.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 39,
+        "end": 55,
+        "value": "Maria Nowakowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 63,
+        "end": 74,
+        "value": "80121211585"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 88,
+        "end": 116,
+        "value": "PL02106013119482925858228144"
+      }
+    ]
+  },
+  {
+    "id": 231,
+    "text": "Kurs EUR/PLN na dzień 20.03.2026 wynosi 4.2850, a USD/PLN 3.9120.",
+    "entities": []
+  },
+  {
+    "id": 232,
+    "text": "Proszę o kontakt z Maria Pawłowski pod numerem 742-944-401 w sprawie wniosku kredytowego nr 2026/03/1847.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 19,
+        "end": 34,
+        "value": "Maria Pawłowski"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 47,
+        "end": 58,
+        "value": "742-944-401"
+      }
+    ]
+  },
+  {
+    "id": 233,
+    "text": "Alert AML: transakcja na konto PL23249013822613354315380390 od klienta Michał Zieliński przekracza próg raportowania.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 71,
+        "end": 87,
+        "value": "Michał Zieliński"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 31,
+        "end": 59,
+        "value": "PL23249013822613354315380390"
+      }
+    ]
+  },
+  {
+    "id": 234,
+    "text": "Dzień dobry, jestem Justyna Mazur i chciałbym otworzyć rachunek bieżący. Mój PESEL to 50052645960.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 20,
+        "end": 33,
+        "value": "Justyna Mazur"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 86,
+        "end": 97,
+        "value": "50052645960"
+      }
+    ]
+  },
+  {
+    "id": 235,
+    "text": "Numer NIP firmy klienta: 9391119269. Kontakt telefoniczny: 612 447 174.",
+    "entities": [
+      {
+        "type": "PL_NIP",
+        "start": 25,
+        "end": 35,
+        "value": "9391119269"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 59,
+        "end": 70,
+        "value": "612 447 174"
+      }
+    ]
+  },
+  {
+    "id": 236,
+    "text": "Raport do GIIF: klient Maria Szymański (NIP: 7128639179) wykonał serię transakcji gotówkowych.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 23,
+        "end": 38,
+        "value": "Maria Szymański"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 45,
+        "end": 55,
+        "value": "7128639179"
+      }
+    ]
+  },
+  {
+    "id": 237,
+    "text": "Bank oferuje konto oszczędnościowe z oprocentowaniem 4.5% dla nowych klientów.",
+    "entities": []
+  },
+  {
+    "id": 238,
+    "text": "W ramach procesu KYC zweryfikowano dane klienta Maciej Nowak, PESEL 82122550276, adres: ul. Słowackiego 100, Szczecin.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 48,
+        "end": 60,
+        "value": "Maciej Nowak"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 68,
+        "end": 79,
+        "value": "82122550276"
+      }
+    ]
+  },
+  {
+    "id": 239,
+    "text": "Numer NIP firmy klienta: 9376184788. Kontakt telefoniczny: +48 800 505 061.",
+    "entities": [
+      {
+        "type": "PL_NIP",
+        "start": 25,
+        "end": 35,
+        "value": "9376184788"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 59,
+        "end": 74,
+        "value": "+48 800 505 061"
+      }
+    ]
+  },
+  {
+    "id": 240,
+    "text": "Faktura VAT wystawiona na NIP 041-792-91-12 dla Andrzej Kowalczyk, adres email: andrzej.kowalczyk@onet.pl.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 48,
+        "end": 65,
+        "value": "Andrzej Kowalczyk"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 30,
+        "end": 43,
+        "value": "041-792-91-12"
+      },
+      {
+        "type": "EMAIL_ADDRESS",
+        "start": 80,
+        "end": 105,
+        "value": "andrzej.kowalczyk@onet.pl"
+      }
+    ]
+  },
+  {
+    "id": 241,
+    "text": "W ramach procesu KYC zweryfikowano dane klienta Elżbieta Kowalczyk, PESEL 98070671343, adres: ul. Mickiewicza 45, Radom.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 48,
+        "end": 66,
+        "value": "Elżbieta Kowalczyk"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 74,
+        "end": 85,
+        "value": "98070671343"
+      }
+    ]
+  },
+  {
+    "id": 242,
+    "text": "Wniosek o kartę kredytową: Sławomir Kamiński, ul. Słowackiego 54, Gdynia, NIP 318-195-88-36, tel. +48 640 312 772.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 27,
+        "end": 44,
+        "value": "Sławomir Kamiński"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 78,
+        "end": 91,
+        "value": "318-195-88-36"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 98,
+        "end": 113,
+        "value": "+48 640 312 772"
+      }
+    ]
+  },
+  {
+    "id": 243,
+    "text": "Audytor prosi o udostępnienie danych klienta Patrycja Kwiatkowski: PESEL 52022405385, nr konta PL 17 1050 2589 0523 5942 4678 3303.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 45,
+        "end": 65,
+        "value": "Patrycja Kwiatkowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 73,
+        "end": 84,
+        "value": "52022405385"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 95,
+        "end": 130,
+        "value": "PL 17 1050 2589 0523 5942 4678 3303"
+      }
+    ]
+  },
+  {
+    "id": 244,
+    "text": "Dane do przelewu: Patrycja Kwiatkowski, IBAN: PL 16 1160 5875 4858 3852 9586 9939, tytuł: opłata za usługę doradztwa.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 18,
+        "end": 38,
+        "value": "Patrycja Kwiatkowski"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 46,
+        "end": 81,
+        "value": "PL 16 1160 5875 4858 3852 9586 9939"
+      }
+    ]
+  },
+  {
+    "id": 245,
+    "text": "Wpłata gotówkowa 15 000 PLN od klienta Natalia Szymański (PESEL 50121475324) na rachunek PL98116053622683602709878816.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 39,
+        "end": 56,
+        "value": "Natalia Szymański"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 64,
+        "end": 75,
+        "value": "50121475324"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 89,
+        "end": 117,
+        "value": "PL98116053622683602709878816"
+      }
+    ]
+  },
+  {
+    "id": 246,
+    "text": "Godziny otwarcia oddziału: poniedziałek-piątek 9:00-17:00, sobota 9:00-13:00.",
+    "entities": []
+  },
+  {
+    "id": 247,
+    "text": "Wpłata gotówkowa 15 000 PLN od klienta Natalia Kwiatkowski (PESEL 99032872066) na rachunek PL54105060688364009119461078.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 39,
+        "end": 58,
+        "value": "Natalia Kwiatkowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 66,
+        "end": 77,
+        "value": "99032872066"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 91,
+        "end": 119,
+        "value": "PL54105060688364009119461078"
+      }
+    ]
+  },
+  {
+    "id": 248,
+    "text": "Klient Piotr Grabowski zamieszkały przy ul. Główna 17, Gdynia, prosi o zmianę limitu karty.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 7,
+        "end": 22,
+        "value": "Piotr Grabowski"
+      }
+    ]
+  },
+  {
+    "id": 249,
+    "text": "Rachunek bankowy PL05102026992018055993700065 należy do Kamil Wiśniewski (PESEL 55070629516).",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 56,
+        "end": 72,
+        "value": "Kamil Wiśniewski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 80,
+        "end": 91,
+        "value": "55070629516"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 17,
+        "end": 45,
+        "value": "PL05102026992018055993700065"
+      }
+    ]
+  },
+  {
+    "id": 250,
+    "text": "Klient Marek Krawczyk zamieszkały przy ul. Kościuszki 96, Gdynia, prosi o zmianę limitu karty.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 7,
+        "end": 21,
+        "value": "Marek Krawczyk"
+      }
+    ]
+  },
+  {
+    "id": 251,
+    "text": "Dokumentacja DORA: dostawca AI przetwarza dane klientów, w tym Paweł Grabowski, PESEL 69020141474.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 63,
+        "end": 78,
+        "value": "Paweł Grabowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 86,
+        "end": 97,
+        "value": "69020141474"
+      }
+    ]
+  },
+  {
+    "id": 252,
+    "text": "W ramach procesu KYC zweryfikowano dane klienta Ewa Nowakowski, PESEL 83042695849, adres: ul. Mickiewicza 114, Łódź.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 48,
+        "end": 62,
+        "value": "Ewa Nowakowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 70,
+        "end": 81,
+        "value": "83042695849"
+      }
+    ]
+  },
+  {
+    "id": 253,
+    "text": "Godziny otwarcia oddziału: poniedziałek-piątek 9:00-17:00, sobota 9:00-13:00.",
+    "entities": []
+  },
+  {
+    "id": 254,
+    "text": "Audytor prosi o udostępnienie danych klienta Grzegorz Kamiński: PESEL 01321474673, nr konta PL 12 1050 9620 1550 6446 7576 0272.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 45,
+        "end": 62,
+        "value": "Grzegorz Kamiński"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 70,
+        "end": 81,
+        "value": "01321474673"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 92,
+        "end": 127,
+        "value": "PL 12 1050 9620 1550 6446 7576 0272"
+      }
+    ]
+  },
+  {
+    "id": 255,
+    "text": "Nowa polityka zarządzania ryzykiem operacyjnym wchodzi w życie z dniem 1 kwietnia 2026.",
+    "entities": []
+  },
+  {
+    "id": 256,
+    "text": "Wpłata gotówkowa 15 000 PLN od klienta Beata Kwiatkowski (PESEL 64012600225) na rachunek PL18114049172236971321161055.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 39,
+        "end": 56,
+        "value": "Beata Kwiatkowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 64,
+        "end": 75,
+        "value": "64012600225"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 89,
+        "end": 117,
+        "value": "PL18114049172236971321161055"
+      }
+    ]
+  },
+  {
+    "id": 257,
+    "text": "Klient Tomasz Dąbrowski zamieszkały przy ul. Ogrodowa 73, Poznań, prosi o zmianę limitu karty.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 7,
+        "end": 23,
+        "value": "Tomasz Dąbrowski"
+      }
+    ]
+  },
+  {
+    "id": 258,
+    "text": "Alert AML: transakcja na konto PL46116030879469320351889906 od klienta Rafał Dąbrowski przekracza próg raportowania.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 71,
+        "end": 86,
+        "value": "Rafał Dąbrowski"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 31,
+        "end": 59,
+        "value": "PL46116030879469320351889906"
+      }
+    ]
+  },
+  {
+    "id": 259,
+    "text": "Zgłoszenie reklamacji od klienta Magdalena Nowak, tel. 689-119-083, dotyczące transakcji z dnia 15.03.2026.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 33,
+        "end": 48,
+        "value": "Magdalena Nowak"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 55,
+        "end": 66,
+        "value": "689-119-083"
+      }
+    ]
+  },
+  {
+    "id": 260,
+    "text": "Rachunek bankowy PL 23 1050 5813 6838 5370 4269 3364 należy do Robert Kozłowski (PESEL 94100645018).",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 63,
+        "end": 79,
+        "value": "Robert Kozłowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 87,
+        "end": 98,
+        "value": "94100645018"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 17,
+        "end": 52,
+        "value": "PL 23 1050 5813 6838 5370 4269 3364"
+      }
+    ]
+  },
+  {
+    "id": 261,
+    "text": "Faktura VAT wystawiona na NIP 6781126695 dla Grzegorz Mazur, adres email: gmazur@poczta.fm.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 45,
+        "end": 59,
+        "value": "Grzegorz Mazur"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 30,
+        "end": 40,
+        "value": "6781126695"
+      },
+      {
+        "type": "EMAIL_ADDRESS",
+        "start": 74,
+        "end": 90,
+        "value": "gmazur@poczta.fm"
+      }
+    ]
+  },
+  {
+    "id": 262,
+    "text": "Wpłata gotówkowa 15 000 PLN od klienta Dorota Kozłowski (PESEL 80112097268) na rachunek PL71106083792654853627469929.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 39,
+        "end": 55,
+        "value": "Dorota Kozłowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 63,
+        "end": 74,
+        "value": "80112097268"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 88,
+        "end": 116,
+        "value": "PL71106083792654853627469929"
+      }
+    ]
+  },
+  {
+    "id": 263,
+    "text": "Rachunek bankowy PL 60 1540 0289 2146 1303 6796 8255 należy do Karolina Krawczyk (PESEL 82051835185).",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 63,
+        "end": 80,
+        "value": "Karolina Krawczyk"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 88,
+        "end": 99,
+        "value": "82051835185"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 17,
+        "end": 52,
+        "value": "PL 60 1540 0289 2146 1303 6796 8255"
+      }
+    ]
+  },
+  {
+    "id": 264,
+    "text": "Raport kwartalny wskazuje na wzrost aktywów o 12% rok do roku.",
+    "entities": []
+  },
+  {
+    "id": 265,
+    "text": "Klient Jakub Szymański zamieszkały przy ul. Kościuszki 6, Katowice, prosi o zmianę limitu karty.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 7,
+        "end": 22,
+        "value": "Jakub Szymański"
+      }
+    ]
+  },
+  {
+    "id": 266,
+    "text": "Notatka: klient Natalia Mazur z Kraków potrzebuje nowego tokenu do bankowości elektronicznej.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 16,
+        "end": 29,
+        "value": "Natalia Mazur"
+      }
+    ]
+  },
+  {
+    "id": 267,
+    "text": "Raport do GIIF: klient Sławomir Wiśniewski (NIP: 514-846-85-38) wykonał serię transakcji gotówkowych.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 23,
+        "end": 42,
+        "value": "Sławomir Wiśniewski"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 49,
+        "end": 62,
+        "value": "514-846-85-38"
+      }
+    ]
+  },
+  {
+    "id": 268,
+    "text": "Kurs EUR/PLN na dzień 20.03.2026 wynosi 4.2850, a USD/PLN 3.9120.",
+    "entities": []
+  },
+  {
+    "id": 269,
+    "text": "Wniosek o kartę kredytową: Rafał Nowakowski, ul. Polna 10, Radom, NIP 4665136445, tel. +48 793 631 230.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 27,
+        "end": 43,
+        "value": "Rafał Nowakowski"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 70,
+        "end": 80,
+        "value": "4665136445"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 87,
+        "end": 102,
+        "value": "+48 793 631 230"
+      }
+    ]
+  },
+  {
+    "id": 270,
+    "text": "Rachunek bankowy PL 44 1090 7960 0358 6460 1378 6267 należy do Agnieszka Nowak (PESEL 66052256325).",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 63,
+        "end": 78,
+        "value": "Agnieszka Nowak"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 86,
+        "end": 97,
+        "value": "66052256325"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 17,
+        "end": 52,
+        "value": "PL 44 1090 7960 0358 6460 1378 6267"
+      }
+    ]
+  },
+  {
+    "id": 271,
+    "text": "W ramach procesu KYC zweryfikowano dane klienta Jakub Zieliński, PESEL 77040510936, adres: ul. Słowackiego 142, Bydgoszcz.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 48,
+        "end": 63,
+        "value": "Jakub Zieliński"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 71,
+        "end": 82,
+        "value": "77040510936"
+      }
+    ]
+  },
+  {
+    "id": 272,
+    "text": "Raport do GIIF: klient Monika Wójcik (NIP: 3432756048) wykonał serię transakcji gotówkowych.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 23,
+        "end": 36,
+        "value": "Monika Wójcik"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 43,
+        "end": 53,
+        "value": "3432756048"
+      }
+    ]
+  },
+  {
+    "id": 273,
+    "text": "System bankowości elektronicznej będzie niedostępny w dniach 25-26 marca z powodu prac serwisowych.",
+    "entities": []
+  },
+  {
+    "id": 274,
+    "text": "Proszę o przelew na konto PL 42 1160 5006 1996 5030 1582 7691 dla klienta Paweł Kwiatkowski.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 74,
+        "end": 91,
+        "value": "Paweł Kwiatkowski"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 26,
+        "end": 61,
+        "value": "PL 42 1160 5006 1996 5030 1582 7691"
+      }
+    ]
+  },
+  {
+    "id": 275,
+    "text": "Dokumentacja DORA: dostawca AI przetwarza dane klientów, w tym Barbara Kowalski, PESEL 75101461441.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 63,
+        "end": 79,
+        "value": "Barbara Kowalski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 87,
+        "end": 98,
+        "value": "75101461441"
+      }
+    ]
+  },
+  {
+    "id": 276,
+    "text": "Audytor prosi o udostępnienie danych klienta Jan Woźniak: PESEL 66042046136, nr konta PL 02 2490 9550 1544 5323 3698 3624.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 45,
+        "end": 56,
+        "value": "Jan Woźniak"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 64,
+        "end": 75,
+        "value": "66042046136"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 86,
+        "end": 121,
+        "value": "PL 02 2490 9550 1544 5323 3698 3624"
+      }
+    ]
+  },
+  {
+    "id": 277,
+    "text": "Regulamin promocji obowiązuje od 1 stycznia 2026 do 31 marca 2026 roku.",
+    "entities": []
+  },
+  {
+    "id": 278,
+    "text": "Alert AML: transakcja na konto PL 35 1060 5557 8432 2701 1310 1669 od klienta Beata Kowalski przekracza próg raportowania.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 78,
+        "end": 92,
+        "value": "Beata Kowalski"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 31,
+        "end": 66,
+        "value": "PL 35 1060 5557 8432 2701 1310 1669"
+      }
+    ]
+  },
+  {
+    "id": 279,
+    "text": "Notatka: klient Kamil Kowalski z Gdańsk potrzebuje nowego tokenu do bankowości elektronicznej.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 16,
+        "end": 30,
+        "value": "Kamil Kowalski"
+      }
+    ]
+  },
+  {
+    "id": 280,
+    "text": "Faktura VAT wystawiona na NIP 201-777-49-02 dla Krzysztof Dąbrowski, adres email: krzysztof.dabrowski@gmail.com.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 48,
+        "end": 67,
+        "value": "Krzysztof Dąbrowski"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 30,
+        "end": 43,
+        "value": "201-777-49-02"
+      },
+      {
+        "type": "EMAIL_ADDRESS",
+        "start": 82,
+        "end": 111,
+        "value": "krzysztof.dabrowski@gmail.com"
+      }
+    ]
+  },
+  {
+    "id": 281,
+    "text": "Zgłoszenie reklamacji od klienta Dorota Wiśniewski, tel. 874-996-165, dotyczące transakcji z dnia 15.03.2026.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 33,
+        "end": 50,
+        "value": "Dorota Wiśniewski"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 57,
+        "end": 68,
+        "value": "874-996-165"
+      }
+    ]
+  },
+  {
+    "id": 282,
+    "text": "Proszę wysłać potwierdzenie na adres natalia85@yahoo.com lub zadzwonić pod numer +48 581 081 866.",
+    "entities": [
+      {
+        "type": "PL_PHONE",
+        "start": 81,
+        "end": 96,
+        "value": "+48 581 081 866"
+      },
+      {
+        "type": "EMAIL_ADDRESS",
+        "start": 37,
+        "end": 56,
+        "value": "natalia85@yahoo.com"
+      }
+    ]
+  },
+  {
+    "id": 283,
+    "text": "Wpłata gotówkowa 15 000 PLN od klienta Justyna Nowak (PESEL 57122247321) na rachunek PL 33 1050 6438 1500 4255 4440 5830.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 39,
+        "end": 52,
+        "value": "Justyna Nowak"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 60,
+        "end": 71,
+        "value": "57122247321"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 85,
+        "end": 120,
+        "value": "PL 33 1050 6438 1500 4255 4440 5830"
+      }
+    ]
+  },
+  {
+    "id": 284,
+    "text": "Raport kwartalny wskazuje na wzrost aktywów o 12% rok do roku.",
+    "entities": []
+  },
+  {
+    "id": 285,
+    "text": "Regulamin promocji obowiązuje od 1 stycznia 2026 do 31 marca 2026 roku.",
+    "entities": []
+  },
+  {
+    "id": 286,
+    "text": "Godziny otwarcia oddziału: poniedziałek-piątek 9:00-17:00, sobota 9:00-13:00.",
+    "entities": []
+  },
+  {
+    "id": 287,
+    "text": "Wniosek o kartę kredytową: Grzegorz Pawłowski, ul. Leśna 121, Sosnowiec, NIP 1030372362, tel. +48 614 727 601.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 27,
+        "end": 45,
+        "value": "Grzegorz Pawłowski"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 77,
+        "end": 87,
+        "value": "1030372362"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 94,
+        "end": 109,
+        "value": "+48 614 727 601"
+      }
+    ]
+  },
+  {
+    "id": 288,
+    "text": "Klient Maciej Zieliński (PESEL: 62051984973) złożył wniosek o kredyt hipoteczny na kwotę 450 000 PLN.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 7,
+        "end": 23,
+        "value": "Maciej Zieliński"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 32,
+        "end": 43,
+        "value": "62051984973"
+      }
+    ]
+  },
+  {
+    "id": 289,
+    "text": "Wniosek o kartę kredytową: Łukasz Kwiatkowski, ul. Piłsudskiego 107, Toruń, NIP 3959724661, tel. +48 772 934 172.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 27,
+        "end": 45,
+        "value": "Łukasz Kwiatkowski"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 80,
+        "end": 90,
+        "value": "3959724661"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 97,
+        "end": 112,
+        "value": "+48 772 934 172"
+      }
+    ]
+  },
+  {
+    "id": 290,
+    "text": "Dzień dobry, jestem Ewa Grabowski i chciałbym otworzyć rachunek bieżący. Mój PESEL to 53011290243.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 20,
+        "end": 33,
+        "value": "Ewa Grabowski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 86,
+        "end": 97,
+        "value": "53011290243"
+      }
+    ]
+  },
+  {
+    "id": 291,
+    "text": "Nowa polityka zarządzania ryzykiem operacyjnym wchodzi w życie z dniem 1 kwietnia 2026.",
+    "entities": []
+  },
+  {
+    "id": 292,
+    "text": "Notatka: klient Małgorzata Kamiński z Bydgoszcz potrzebuje nowego tokenu do bankowości elektronicznej.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 16,
+        "end": 35,
+        "value": "Małgorzata Kamiński"
+      }
+    ]
+  },
+  {
+    "id": 293,
+    "text": "Audytor prosi o udostępnienie danych klienta Tomasz Mazur: PESEL 76071597499, nr konta PL75249004872622612011013726.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 45,
+        "end": 57,
+        "value": "Tomasz Mazur"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 65,
+        "end": 76,
+        "value": "76071597499"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 87,
+        "end": 115,
+        "value": "PL75249004872622612011013726"
+      }
+    ]
+  },
+  {
+    "id": 294,
+    "text": "Wniosek o kartę kredytową: Jakub Kwiatkowski, ul. Kolejowa 96, Kraków, NIP 562-884-31-89, tel. 720-089-434.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 27,
+        "end": 44,
+        "value": "Jakub Kwiatkowski"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 75,
+        "end": 88,
+        "value": "562-884-31-89"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 95,
+        "end": 106,
+        "value": "720-089-434"
+      }
+    ]
+  },
+  {
+    "id": 295,
+    "text": "Zgłoszenie reklamacji od klienta Łukasz Wójcik, tel. 883 158 935, dotyczące transakcji z dnia 15.03.2026.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 33,
+        "end": 46,
+        "value": "Łukasz Wójcik"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 53,
+        "end": 64,
+        "value": "883 158 935"
+      }
+    ]
+  },
+  {
+    "id": 296,
+    "text": "Weryfikacja tożsamości klienta Aleksandra Kowalczyk, numer PESEL 80041507946, zakończona pozytywnie.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 31,
+        "end": 51,
+        "value": "Aleksandra Kowalczyk"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 65,
+        "end": 76,
+        "value": "80041507946"
+      }
+    ]
+  },
+  {
+    "id": 297,
+    "text": "Dane do przelewu: Magdalena Kozłowski, IBAN: PL34105096600876419952952287, tytuł: opłata za usługę doradztwa.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 18,
+        "end": 37,
+        "value": "Magdalena Kozłowski"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 45,
+        "end": 73,
+        "value": "PL34105096600876419952952287"
+      }
+    ]
+  },
+  {
+    "id": 298,
+    "text": "Regulamin promocji obowiązuje od 1 stycznia 2026 do 31 marca 2026 roku.",
+    "entities": []
+  },
+  {
+    "id": 299,
+    "text": "Dokumentacja DORA: dostawca AI przetwarza dane klientów, w tym Joanna Wiśniewski, PESEL 01302263863.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 63,
+        "end": 80,
+        "value": "Joanna Wiśniewski"
+      },
+      {
+        "type": "PL_PESEL",
+        "start": 88,
+        "end": 99,
+        "value": "01302263863"
+      }
+    ]
+  },
+  {
+    "text": "Proszę obciążyć kartę 4111 1111 1111 1111 do dnia 15.04.2026 i wysłać potwierdzenie na portal https://platnosci.bank.pl/potwierdzenie.",
+    "entities": [
+      {
+        "type": "CREDIT_CARD",
+        "start": 22,
+        "end": 41,
+        "value": "4111 1111 1111 1111"
+      },
+      {
+        "type": "DATE_TIME",
+        "start": 50,
+        "end": 60,
+        "value": "15.04.2026"
+      },
+      {
+        "type": "URL",
+        "start": 94,
+        "end": 133,
+        "value": "https://platnosci.bank.pl/potwierdzenie"
+      }
+    ],
+    "id": 300
+  },
+  {
+    "text": "Spotkanie z klientem odbędzie się 2026-05-21 o 14:30 w Warszawie przy ul. Marszałkowska 10.",
+    "entities": [
+      {
+        "type": "DATE_TIME",
+        "start": 34,
+        "end": 44,
+        "value": "2026-05-21"
+      },
+      {
+        "type": "DATE_TIME",
+        "start": 47,
+        "end": 52,
+        "value": "14:30"
+      },
+      {
+        "type": "LOCATION",
+        "start": 55,
+        "end": 64,
+        "value": "Warszawie"
+      },
+      {
+        "type": "LOCATION",
+        "start": 70,
+        "end": 90,
+        "value": "ul. Marszałkowska 10"
+      }
+    ],
+    "id": 301
+  },
+  {
+    "text": "Dokumentację medyczną podpisała dr Anna Nowak, numer prawa wykonywania zawodu 1234567, w oddziale Kraków.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 35,
+        "end": 45,
+        "value": "Anna Nowak"
+      },
+      {
+        "type": "MEDICAL_LICENSE",
+        "start": 78,
+        "end": 85,
+        "value": "1234567"
+      },
+      {
+        "type": "LOCATION",
+        "start": 98,
+        "end": 104,
+        "value": "Kraków"
+      }
+    ],
+    "id": 302
+  },
+  {
+    "text": "W formularzu referencyjnym wpisano NRP A1B2C3D4E5 oraz adres strony http://intranet.bank.local/pomoc.",
+    "entities": [
+      {
+        "type": "NRP",
+        "start": 39,
+        "end": 49,
+        "value": "A1B2C3D4E5"
+      },
+      {
+        "type": "URL",
+        "start": 68,
+        "end": 100,
+        "value": "http://intranet.bank.local/pomoc"
+      }
+    ],
+    "id": 303
+  },
+  {
+    "text": "Brytyjski numer NHS 943 476 5919 został przekazany konsultantowi John Smith 12/03/2026.",
+    "entities": [
+      {
+        "type": "UK_NHS",
+        "start": 20,
+        "end": 32,
+        "value": "943 476 5919"
+      },
+      {
+        "type": "PERSON",
+        "start": 65,
+        "end": 75,
+        "value": "John Smith"
+      },
+      {
+        "type": "DATE_TIME",
+        "start": 76,
+        "end": 86,
+        "value": "12/03/2026"
+      }
+    ],
+    "id": 304
+  },
+  {
+    "text": "Klient z USA okazał prawo jazdy D123-456-78-901-0 oraz podał adres email: michael.brown@example.com.",
+    "entities": [
+      {
+        "type": "US_DRIVER_LICENSE",
+        "start": 32,
+        "end": 49,
+        "value": "D123-456-78-901-0"
+      },
+      {
+        "type": "EMAIL_ADDRESS",
+        "start": 74,
+        "end": 99,
+        "value": "michael.brown@example.com"
+      }
+    ],
+    "id": 305
+  },
+  {
+    "text": "Rezerwacja wizyty dla Katarzyna Wiśniewska została zapisana na 7 maja 2026 r. o 09:15 w Gdańsku.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 22,
+        "end": 42,
+        "value": "Katarzyna Wiśniewska"
+      },
+      {
+        "type": "DATE_TIME",
+        "start": 63,
+        "end": 74,
+        "value": "7 maja 2026"
+      },
+      {
+        "type": "DATE_TIME",
+        "start": 80,
+        "end": 85,
+        "value": "09:15"
+      },
+      {
+        "type": "LOCATION",
+        "start": 88,
+        "end": 95,
+        "value": "Gdańsku"
+      }
+    ],
+    "id": 306
+  },
+  {
+    "text": "Adres korespondencyjny klienta to Poznań, ul. Słowackiego 8/12, a numer karty zapisano jako 5500-0000-0000-0004.",
+    "entities": [
+      {
+        "type": "LOCATION",
+        "start": 34,
+        "end": 40,
+        "value": "Poznań"
+      },
+      {
+        "type": "LOCATION",
+        "start": 42,
+        "end": 62,
+        "value": "ul. Słowackiego 8/12"
+      },
+      {
+        "type": "CREDIT_CARD",
+        "start": 92,
+        "end": 111,
+        "value": "5500-0000-0000-0004"
+      }
+    ],
+    "id": 307
+  },
+  {
+    "text": "Wniosek złożono 01.06.2026, identyfikator NRP ZXCV123456, a lokalizacja oddziału to Wrocław Rynek 1.",
+    "entities": [
+      {
+        "type": "DATE_TIME",
+        "start": 16,
+        "end": 26,
+        "value": "01.06.2026"
+      },
+      {
+        "type": "NRP",
+        "start": 46,
+        "end": 56,
+        "value": "ZXCV123456"
+      },
+      {
+        "type": "LOCATION",
+        "start": 84,
+        "end": 99,
+        "value": "Wrocław Rynek 1"
+      }
+    ],
+    "id": 308
+  },
+  {
+    "text": "Doktor Piotr Zieliński potwierdził numer PWZ 7654321 i odesłał pacjenta na stronę https://szpital.example.org/rejestracja.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 7,
+        "end": 22,
+        "value": "Piotr Zieliński"
+      },
+      {
+        "type": "MEDICAL_LICENSE",
+        "start": 45,
+        "end": 52,
+        "value": "7654321"
+      },
+      {
+        "type": "URL",
+        "start": 82,
+        "end": 121,
+        "value": "https://szpital.example.org/rejestracja"
+      }
+    ],
+    "id": 309
+  },
+  {
+    "text": "Osoba kontaktowa Maria Kowalska podała numer telefonu 601 234 567 i termin rozmowy 2026/07/11 16:45.",
+    "entities": [
+      {
+        "type": "PERSON",
+        "start": 17,
+        "end": 31,
+        "value": "Maria Kowalska"
+      },
+      {
+        "type": "PL_PHONE",
+        "start": 54,
+        "end": 65,
+        "value": "601 234 567"
+      },
+      {
+        "type": "DATE_TIME",
+        "start": 83,
+        "end": 93,
+        "value": "2026/07/11"
+      },
+      {
+        "type": "DATE_TIME",
+        "start": 94,
+        "end": 99,
+        "value": "16:45"
+      }
+    ],
+    "id": 310
+  },
+  {
+    "text": "W raporcie wpisano PESEL 02211312384, NIP 525-24-52-353 oraz konto PL61109010140000071219812874 dnia 18.08.2026.",
+    "entities": [
+      {
+        "type": "PL_PESEL",
+        "start": 25,
+        "end": 36,
+        "value": "02211312384"
+      },
+      {
+        "type": "PL_NIP",
+        "start": 42,
+        "end": 55,
+        "value": "525-24-52-353"
+      },
+      {
+        "type": "PL_IBAN",
+        "start": 67,
+        "end": 95,
+        "value": "PL61109010140000071219812874"
+      },
+      {
+        "type": "DATE_TIME",
+        "start": 101,
+        "end": 111,
+        "value": "18.08.2026"
+      }
+    ],
+    "id": 311
+  }
+]
