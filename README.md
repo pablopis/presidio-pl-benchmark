@@ -10,6 +10,25 @@ Banks deploying LLMs under DORA and EU AI Act need PII pre-filtering before data
 
 This repo answers that question with hard numbers.
 
+## Results
+
+On the current 312-sample synthetic benchmark dataset, adding custom Polish recognizers and Polish spaCy NLP materially improves detection quality versus vanilla Presidio.
+
+| Configuration | Precision | Recall | F1 |
+|---|---:|---:|---:|
+| Vanilla Presidio (`en`) | 38.18% | 52.10% | 44.07% |
+| Custom PL Recognizers (`pl` NLP) | 59.30% | 97.33% | 73.70% |
+
+### Key takeaways
+
+- **PERSON**: improved from `69.10%` F1 to `97.40%` F1
+- **PL_PESEL**: improved from `0.00%` recall to `98.91%` recall
+- **PL_NIP**: improved from `0.00%` recall to `98.25%` recall
+- **PL_IBAN**: improved from `63.74%` F1 to `81.05%` F1
+- **PL_PHONE**: improved from `31.65%` F1 to `58.88%` F1
+
+This makes the benchmark useful not just as a demo, but as evidence that language-specific recognizers are necessary for production-grade PII detection in Polish banking workflows.
+
 ## Custom Recognizers
 
 | Recognizer | Entity Type | Method | Validation |
