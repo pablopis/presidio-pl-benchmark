@@ -1,0 +1,194 @@
+{
+  "Vanilla Presidio (en)": {
+    "total": {
+      "precision": 0.38181818181818183,
+      "recall": 0.5209923664122137,
+      "f1": 0.4406779661016949
+    },
+    "per_entity": {
+      "PERSON": {
+        "tp": 189,
+        "fp": 152,
+        "fn": 17,
+        "support": 206
+      },
+      "PL_PHONE": {
+        "tp": 22,
+        "fp": 59,
+        "fn": 36,
+        "support": 58
+      },
+      "PL_NIP": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 57,
+        "support": 57
+      },
+      "LOCATION": {
+        "tp": 0,
+        "fp": 53,
+        "fn": 7,
+        "support": 7
+      },
+      "URL": {
+        "tp": 3,
+        "fp": 24,
+        "fn": 0,
+        "support": 3
+      },
+      "EMAIL_ADDRESS": {
+        "tp": 21,
+        "fp": 0,
+        "fn": 0,
+        "support": 21
+      },
+      "DATE_TIME": {
+        "tp": 6,
+        "fp": 98,
+        "fn": 4,
+        "support": 10
+      },
+      "PL_IBAN": {
+        "tp": 29,
+        "fp": 0,
+        "fn": 33,
+        "support": 62
+      },
+      "PL_PESEL": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 92,
+        "support": 92
+      },
+      "UK_NHS": {
+        "tp": 1,
+        "fp": 7,
+        "fn": 0,
+        "support": 1
+      },
+      "NRP": {
+        "tp": 0,
+        "fp": 37,
+        "fn": 2,
+        "support": 2
+      },
+      "MEDICAL_LICENSE": {
+        "tp": 0,
+        "fp": 3,
+        "fn": 2,
+        "support": 2
+      },
+      "US_DRIVER_LICENSE": {
+        "tp": 0,
+        "fp": 3,
+        "fn": 1,
+        "support": 1
+      },
+      "CREDIT_CARD": {
+        "tp": 2,
+        "fp": 6,
+        "fn": 0,
+        "support": 2
+      }
+    }
+  },
+  "Custom PL Recognizers (pl NLP)": {
+    "total": {
+      "precision": 0.5930232558139535,
+      "recall": 0.9732824427480916,
+      "f1": 0.7369942196531792
+    },
+    "per_entity": {
+      "PL_PHONE": {
+        "tp": 58,
+        "fp": 81,
+        "fn": 0,
+        "support": 58
+      },
+      "PL_NIP": {
+        "tp": 56,
+        "fp": 0,
+        "fn": 1,
+        "support": 57
+      },
+      "LOCATION": {
+        "tp": 5,
+        "fp": 140,
+        "fn": 2,
+        "support": 7
+      },
+      "PERSON": {
+        "tp": 206,
+        "fp": 11,
+        "fn": 0,
+        "support": 206
+      },
+      "URL": {
+        "tp": 3,
+        "fp": 24,
+        "fn": 0,
+        "support": 3
+      },
+      "EMAIL_ADDRESS": {
+        "tp": 21,
+        "fp": 0,
+        "fn": 0,
+        "support": 21
+      },
+      "DATE_TIME": {
+        "tp": 6,
+        "fp": 18,
+        "fn": 4,
+        "support": 10
+      },
+      "PL_IBAN": {
+        "tp": 62,
+        "fp": 29,
+        "fn": 0,
+        "support": 62
+      },
+      "PL_PESEL": {
+        "tp": 91,
+        "fp": 1,
+        "fn": 1,
+        "support": 92
+      },
+      "MEDICAL_LICENSE": {
+        "tp": 0,
+        "fp": 3,
+        "fn": 2,
+        "support": 2
+      },
+      "ORGANIZATION": {
+        "tp": 0,
+        "fp": 37,
+        "fn": 0,
+        "support": 0
+      },
+      "CREDIT_CARD": {
+        "tp": 2,
+        "fp": 6,
+        "fn": 0,
+        "support": 2
+      },
+      "NRP": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "support": 2
+      },
+      "UK_NHS": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "support": 1
+      },
+      "US_DRIVER_LICENSE": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "support": 1
+      }
+    }
+  }
+}
